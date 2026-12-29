@@ -1,9 +1,834 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
  "fetched": "2026-12-29",
- "synced": "2026-12-29T20:13:31.070Z",
- "full": "2026-12-29T19:53:15.353Z",
+ "synced": "2026-12-29T20:16:08.995Z",
+ "full": "2026-12-29T20:16:08.995Z",
  "issues": [
+  {
+   "id": 190312,
+   "series_id": 18387,
+   "series": "Captain America",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-15",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-ff0b3207-3a0a-4d3a-bdd7-1a1d792d2c04-0.jpg"
+  },
+  {
+   "id": 190316,
+   "series_id": 18391,
+   "series": "Sorcerer Supreme: Rise of the Scarlet Witch",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-15",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-b9f9a2d2-f2e3-44d2-abf1-da51414e8768-0.jpg"
+  },
+  {
+   "id": 190317,
+   "series_id": 18392,
+   "series": "Moonstar: Edge of Doubt",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-15",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-e6443709-2c04-4832-b35d-2db5d57e6636-0.jpg"
+  },
+  {
+   "id": 185496,
+   "series_id": 17553,
+   "series": "Absolute Batman: Beyond Ark M",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/072b7c9a3df2428c8316d554b95cef1e.jpg"
+  },
+  {
+   "id": 185771,
+   "series_id": 16233,
+   "series": "Badrock",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/16/Badrock_005_2026_001.jpg"
+  },
+  {
+   "id": 187684,
+   "series_id": 17280,
+   "series": "I Saw Spawn",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/18/I_Saw_Spawn_-_A_Twisted_Christmas_Tale_002_2026_001.webp"
+  },
+  {
+   "id": 187715,
+   "series_id": 16894,
+   "series": "Avengelyne",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/a958c3869ebd408fbe152e4525bd9874.jpg"
+  },
+  {
+   "id": 187717,
+   "series_id": 16601,
+   "series": "Crowbound",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/eaf409cbcef04c08a291d22cff4005fd.jpg"
+  },
+  {
+   "id": 187718,
+   "series_id": 14495,
+   "series": "D'Orc",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "11",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/d57fbdfea2b8423da021f43c81fc14f0.jpg"
+  },
+  {
+   "id": 187719,
+   "series_id": 9686,
+   "series": "Deadly Tales of the Gunslinger",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "21",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/5a5dc3b5d27a4787a41d47b8c0bba83a.jpg"
+  },
+  {
+   "id": 187720,
+   "series_id": 16347,
+   "series": "Death Vigil",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/2e7d32624ca84610a7ec2307361cd215.jpg"
+  },
+  {
+   "id": 187722,
+   "series_id": 15564,
+   "series": "Odin",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "6",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/9efc9aef88de4b3f8f8e01bdf4265db7.jpg"
+  },
+  {
+   "id": 187723,
+   "series_id": 7269,
+   "series": "Redcoat",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "22",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/c37f1aed1e5840b6b48543467339924f.jpg"
+  },
+  {
+   "id": 187724,
+   "series_id": 17845,
+   "series": "The Darkness vs. The Magdalena",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/fdf1beaa68864ed6906dc8860428b784.jpg"
+  },
+  {
+   "id": 187725,
+   "series_id": 17846,
+   "series": "The Forgotten Five",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/73d6744c8f0645bea1ba377695a761ba.jpg"
+  },
+  {
+   "id": 187726,
+   "series_id": 16612,
+   "series": "The Karman Blade",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/05ea8e1bf65b47708b6dfc2bdad09d94.jpg"
+  },
+  {
+   "id": 187728,
+   "series_id": 10354,
+   "series": "Absolute Flash",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "22",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/fd427ad069c4417c8aa341a601da9552.jpg"
+  },
+  {
+   "id": 187729,
+   "series_id": 3173,
+   "series": "Batman / Superman: World's Finest",
+   "year": 2022,
+   "publisher": "DC",
+   "number": "58",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/419c25b69fa84137933657c9180d18e2.jpg"
+  },
+  {
+   "id": 187730,
+   "series_id": 15295,
+   "series": "Batwoman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/da342f5f03a6484893b7723a32dd710b.jpg"
+  },
+  {
+   "id": 187731,
+   "series_id": 6,
+   "series": "Catwoman",
+   "year": 2018,
+   "publisher": "DC",
+   "number": "94",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/1471e6200b5e4dd5922b14e1156ac3b7.jpg"
+  },
+  {
+   "id": 187733,
+   "series_id": 15296,
+   "series": "Deathstroke: The Terminator",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/47fe81dcdfd447b5b3395f29dfbb7d93.jpg"
+  },
+  {
+   "id": 187734,
+   "series_id": 1510,
+   "series": "Detective Comics",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "1116",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/f9d01c851a5b456397479f549094cc13.jpg"
+  },
+  {
+   "id": 187735,
+   "series_id": 14910,
+   "series": "End of Life",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/fb696b325ccd4d068f28a2642e86c789.jpg"
+  },
+  {
+   "id": 187736,
+   "series_id": 15297,
+   "series": "Lobo",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/a55e04d4bf6540eb836619dfa129daa6.jpg"
+  },
+  {
+   "id": 187737,
+   "series_id": 15298,
+   "series": "New Titans",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "42",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/f330b6c0b85741fa90af5297bfd6bcf6.jpg"
+  },
+  {
+   "id": 187738,
+   "series_id": 981,
+   "series": "Nightwing",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "145",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/04e4c0ea9b1e4c01a5a3734b6cba76e9.jpg"
+  },
+  {
+   "id": 187739,
+   "series_id": 11731,
+   "series": "Superman Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "20",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/superman-unlimited-20.jpg"
+  },
+  {
+   "id": 187740,
+   "series_id": 17847,
+   "series": "Tales of the Green Lantern Corps: Training Day",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/ab34284cff7a48b7891c0dbc2cc5a6fa.jpg"
+  },
+  {
+   "id": 187765,
+   "series_id": 17270,
+   "series": "Avengers",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/950d21adc1d24193a4da2035eba4a51d.jpg"
+  },
+  {
+   "id": 187766,
+   "series_id": 17854,
+   "series": "Black Widow: Black, White & Red Room",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/e9346cd18f9c41feb50bbfed54f35f43.jpg"
+  },
+  {
+   "id": 187767,
+   "series_id": 12316,
+   "series": "Fantastic Four",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "20",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/c21ae7233b6c4893b87116c8570ecc26.jpg"
+  },
+  {
+   "id": 187768,
+   "series_id": 17271,
+   "series": "Friendly Neighborhood Mary Jane",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/10ebec6139b841af8887c9f283330305.jpg"
+  },
+  {
+   "id": 187769,
+   "series_id": 14660,
+   "series": "Iron Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "13",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/8d94ea734c604102a12de2cc1f4cfd85.jpg"
+  },
+  {
+   "id": 187770,
+   "series_id": 16886,
+   "series": "Midnight Fantastic Four",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/26/1c3fdf1593b84bfa84da26e13f032dab.jpg"
+  },
+  {
+   "id": 187771,
+   "series_id": 16885,
+   "series": "Midnight Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/26/c4acdd5adf7646f2a71e84196d2f2002.jpg"
+  },
+  {
+   "id": 187772,
+   "series_id": 16884,
+   "series": "Midnight X-Men",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/10/26/8d6b8e72aca8425d8670940a09ff8aff.jpg"
+  },
+  {
+   "id": 187773,
+   "series_id": 17611,
+   "series": "Spectacular Spider-Man",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "7",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/081ab2e5e9fa4195b80ac905112f6973.jpg"
+  },
+  {
+   "id": 187774,
+   "series_id": 17276,
+   "series": "Spider-Woman",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/465de21b90f045bdb01016276a2bfebb.jpg"
+  },
+  {
+   "id": 187775,
+   "series_id": 12881,
+   "series": "Thor",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "804",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/1d47bda7f10349e7af2672525d7de7e7.jpg"
+  },
+  {
+   "id": 187776,
+   "series_id": 16631,
+   "series": "Tomb of Apocalypse",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/4cda9a2d756d4fc19aa71bdef5063769.jpg"
+  },
+  {
+   "id": 187778,
+   "series_id": 17855,
+   "series": "Wolverine: Origin III – The Dark Age",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/bc36078c363d49269f6bced3323d05e5.jpg"
+  },
+  {
+   "id": 187913,
+   "series_id": 17512,
+   "series": "Predator vs. Punisher",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/13/9a0bf93b9a594e7cb52ad555052a5eb2.jpg"
+  },
+  {
+   "id": 190059,
+   "series_id": 229,
+   "series": "MAD Magazine",
+   "year": 2018,
+   "publisher": "DC",
+   "number": "603",
+   "cutoff": null,
+   "release": "2026-12-16",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/b9afe1101447486faac8b4661fb73bc4.jpg"
+  },
+  {
+   "id": 190311,
+   "series_id": 18386,
+   "series": "Daredevil",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-22",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-eb4488a2-2fc8-4874-969f-05b63e2efe67-0.jpg"
+  },
+  {
+   "id": 190313,
+   "series_id": 18388,
+   "series": "Alias: Red Band - Deal with the Devil",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-22",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-5712e174-8e54-4a56-a514-0eb034fb2ba5-0.jpg"
+  },
+  {
+   "id": 166545,
+   "series_id": 8487,
+   "series": "Hyde Street",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "14",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/04/25/59d5bdf7dca141689423c6f913282223.jpg"
+  },
+  {
+   "id": 185489,
+   "series_id": 2943,
+   "series": "Radiant Black",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "45",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/09/28/4a6baee7190a4c0d919e6d93e6dfcfea.jpg"
+  },
+  {
+   "id": 185806,
+   "series_id": 15395,
+   "series": "Bizarro: Year None",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/5bd30759b7844a96b0678f0863273164.jpg"
+  },
+  {
+   "id": 185858,
+   "series_id": 16016,
+   "series": "100 Bullets: The US of Anger",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/d1b7845f006b40b2980fd8f843c1d542.jpg"
+  },
+  {
+   "id": 185884,
+   "series_id": 16445,
+   "series": "Miles Morales: Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/1be19d53dbf44545a59db6dfdeef9dc6.jpg"
+  },
+  {
+   "id": 187741,
+   "series_id": 5545,
+   "series": "Wonder Woman",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "40",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/3a61a8a7f7c6428dbfe23394af1cd69b.jpg"
+  },
+  {
+   "id": 187777,
+   "series_id": 8106,
+   "series": "Uncanny X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "40",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/1f92eb8f3fb54f8db89f422894ab8320.jpg"
+  },
+  {
+   "id": 187885,
+   "series_id": 17551,
+   "series": "Chainkata",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/2a7aeb26c6a245fb95425e733d3317cc.jpg"
+  },
+  {
+   "id": 187886,
+   "series_id": 7231,
+   "series": "Feral",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "29",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/ccc2332b2c584ffba6223973d88357ac.jpg"
+  },
+  {
+   "id": 187889,
+   "series_id": 9473,
+   "series": "Hornsby & Halo",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "18",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/52a4d61e2cfb4fd399f1baac9783edff.jpg"
+  },
+  {
+   "id": 187890,
+   "series_id": 15477,
+   "series": "If Destruction Be Our Lot",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/90632aa87b2f4c82b5d915d7a67e5d8d.jpg"
+  },
+  {
+   "id": 187891,
+   "series_id": 16623,
+   "series": "Ofiusa",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/2fd7009aa9834324a18c0e959ecb347d.jpg"
+  },
+  {
+   "id": 187896,
+   "series_id": 16104,
+   "series": "The Eye Collector",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/2108a3c8785a4e7b8a13c44060e58e99.jpg"
+  },
+  {
+   "id": 187897,
+   "series_id": 4252,
+   "series": "The Scorched",
+   "year": 2022,
+   "publisher": "Image",
+   "number": "58",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/b63fa589e41842b1b1adf5c351bf4068.jpg"
+  },
+  {
+   "id": 187899,
+   "series_id": 17876,
+   "series": "Vampire on Aisle 6",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/9fa0e657323044a597722a10f143d86b.jpg"
+  },
+  {
+   "id": 187901,
+   "series_id": 8482,
+   "series": "Absolute Wonder Woman",
+   "year": 2024,
+   "publisher": "DC",
+   "number": "27",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/21cfa04622914b29b924439dff72d1a8.jpg"
+  },
+  {
+   "id": 187904,
+   "series_id": 4913,
+   "series": "Green Lantern",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "42",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/gl-42.jpg"
+  },
+  {
+   "id": 187905,
+   "series_id": 2053,
+   "series": "Harley Quinn",
+   "year": 2021,
+   "publisher": "DC",
+   "number": "69",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/3513a6cfcb4443e7b60ae95f987be898.jpg"
+  },
+  {
+   "id": 187906,
+   "series_id": 9044,
+   "series": "Justice League Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "26",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/40ada7ef41944ff98a5b1fd39f415237.jpg"
+  },
+  {
+   "id": 187907,
+   "series_id": 4158,
+   "series": "Superman",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "45",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/add2d1892a7445f8ad5bf7abf9521e55.jpg"
+  },
+  {
+   "id": 187908,
+   "series_id": 5587,
+   "series": "The Flash",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "40",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/88c8b3179c3f4421b3026c2c2c7a5a50.jpg"
+  },
+  {
+   "id": 187909,
+   "series_id": 15526,
+   "series": "Zatanna",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "9",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/zatanna-9.jpg"
+  },
+  {
+   "id": 187910,
+   "series_id": 15328,
+   "series": "Daredevil",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "10",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/2db0f5ef98f24990aa0b43aa4c273842.jpg"
+  },
+  {
+   "id": 187911,
+   "series_id": 17877,
+   "series": "Fantastic Four: Incursions",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/5705f705372342458400e7fd30a52891.jpg"
+  },
+  {
+   "id": 187912,
+   "series_id": 17878,
+   "series": "Jessica Jones: Alias",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/5dffb5e3a7684c3a97d6e9e2c5c7b4c3.jpg"
+  },
+  {
+   "id": 187914,
+   "series_id": 15229,
+   "series": "Punisher",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "12",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/2de553c3ca9041ba94bf1e6eab946bbb.jpg"
+  },
+  {
+   "id": 187915,
+   "series_id": 10958,
+   "series": "The Amazing Spider-Man",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "1006",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/10630774687149a5a91ff5dbcc53fdab.jpg"
+  },
+  {
+   "id": 187916,
+   "series_id": 16692,
+   "series": "The Amazing Venom",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/5dab4fa3086c44998ca7d235786e23e5.jpg"
+  },
+  {
+   "id": 187917,
+   "series_id": 7914,
+   "series": "X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "43",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/047d3ec7b36248fc95a4666ed0bbf206.jpg"
+  },
+  {
+   "id": 187918,
+   "series_id": 17556,
+   "series": "X-Orcists",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/21/4f1030b6bc24493687db1cdf5454a4d0.jpg"
+  },
   {
    "id": 188953,
    "series_id": 16670,
@@ -12,7 +837,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/f8a73f0783794b4faa0b1dd2525704c4.jpg"
   },
   {
    "id": 188954,
@@ -22,7 +848,8 @@
    "publisher": "Image",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/3617ba163538473ba489a41b75da019b.jpg"
   },
   {
    "id": 188955,
@@ -32,7 +859,8 @@
    "publisher": "Image",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/final-boss-12.jpg"
   },
   {
    "id": 188956,
@@ -42,7 +870,8 @@
    "publisher": "Image",
    "number": "61",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/cbf8fc75da394eb3a8a60d608c645d2f.jpg"
   },
   {
    "id": 188958,
@@ -52,7 +881,8 @@
    "publisher": "Image",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/49d2fcb5cb9c41d1a90e86cc37dc03ac.jpg"
   },
   {
    "id": 188959,
@@ -62,7 +892,8 @@
    "publisher": "Image",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/dcd908116df940e0a13627ef18ea2cf9.jpg"
   },
   {
    "id": 188960,
@@ -72,7 +903,8 @@
    "publisher": "Image",
    "number": "284",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/10bb49b7cf6648dc839a5bbb058e52ea.jpg"
   },
   {
    "id": 188961,
@@ -82,7 +914,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/6993bcf06729430793d468a026f62142.jpg"
   },
   {
    "id": 188962,
@@ -92,7 +925,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/cfba28db317c4f079f2e208ce3bb08aa.jpg"
   },
   {
    "id": 188965,
@@ -102,7 +936,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/64bc7a45182e4869a31cf639d75ec2ab.jpg"
   },
   {
    "id": 188966,
@@ -112,7 +947,8 @@
    "publisher": "Marvel",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/0662b30d9f194293b2d6ed5189dd186a.jpg"
   },
   {
    "id": 188967,
@@ -122,7 +958,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/9c281224c85a4577a463f35b67ef1173.jpg"
   },
   {
    "id": 188968,
@@ -132,7 +969,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/7c68bca183c54ec69ab3d61f5461a410.jpg"
   },
   {
    "id": 188969,
@@ -142,7 +980,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/6a0b77497f464b2ca78c8d59a51e8860.jpg"
   },
   {
    "id": 188970,
@@ -152,7 +991,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2026-12-30"
+   "release": "2026-12-30",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/6f57bb5187834688b8f42a7773045ab1.jpg"
   },
   {
    "id": 190314,
@@ -162,7 +1002,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-01-05"
+   "release": "2027-01-05",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-fb9768c3-81ab-4685-8e8e-c2dcaa6604ae-0.jpg"
   },
   {
    "id": 190315,
@@ -172,7 +1013,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": null,
-   "release": "2027-01-05"
+   "release": "2027-01-05",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-bde92f6f-9363-4cec-ab61-39c08991a6be-0.jpg"
   },
   {
    "id": 130958,
@@ -182,7 +1024,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": null,
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2024/11/07/bfe9b9b4f9344f7c945543f8eaaa9080.jpg"
   },
   {
    "id": 185476,
@@ -192,7 +1035,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/09/28/b162d726db3d4da0a0d572e80a6c68cb.jpg"
   },
   {
    "id": 185775,
@@ -202,7 +1046,8 @@
    "publisher": "Image",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/10/03/1f710b2a36a84f32ad731e1fa44be5e7.jpg"
   },
   {
    "id": 185781,
@@ -212,7 +1057,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/08/large-8030423.jpg"
   },
   {
    "id": 185859,
@@ -222,7 +1068,8 @@
    "publisher": "DC",
    "number": "21",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/08/large-2823998.jpg"
   },
   {
    "id": 185877,
@@ -232,7 +1079,8 @@
    "publisher": "Image",
    "number": "9",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/10/05/0df435616a664b16a1016beaa49c128f.jpg"
   },
   {
    "id": 185889,
@@ -242,7 +1090,8 @@
    "publisher": "Marvel",
    "number": "10",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/10/05/53505119bcb74f1bab864ce9240b0051.jpg"
   },
   {
    "id": 187894,
@@ -252,7 +1101,8 @@
    "publisher": "Image",
    "number": "10",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/darkness-10.jpg"
   },
   {
    "id": 188964,
@@ -262,7 +1112,8 @@
    "publisher": "Image",
    "number": "8",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/a802c3568fda4148bbb60956039b67ad.jpg"
   },
   {
    "id": 188994,
@@ -272,7 +1123,8 @@
    "publisher": "DC",
    "number": "27",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/72b0cd0a6a7f444da9966b3570e4c59c.jpg"
   },
   {
    "id": 188995,
@@ -282,7 +1134,8 @@
    "publisher": "DC",
    "number": "27",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/2aa3646d53724090ae856fe7f542e96e.jpg"
   },
   {
    "id": 188996,
@@ -292,7 +1145,8 @@
    "publisher": "DC",
    "number": "17",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/b163a8b737504866b0f812b4d0c46375.jpg"
   },
   {
    "id": 188997,
@@ -302,7 +1156,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/80e708d679f94347ba4d0e29cb89b751.jpg"
   },
   {
    "id": 188998,
@@ -312,7 +1167,8 @@
    "publisher": "DC",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/0ffe07f214da4e9eb005996d13586d98.jpg"
   },
   {
    "id": 188999,
@@ -322,7 +1178,8 @@
    "publisher": "DC",
    "number": "51",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/7f67544e27a0473485f3b32afc0730c5.jpg"
   },
   {
    "id": 189000,
@@ -332,7 +1189,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/d9420734ada2446abd3e53cfdceeb17a.jpg"
   },
   {
    "id": 189001,
@@ -342,7 +1200,8 @@
    "publisher": "DC",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/c10efe64eeee4916b3bdbb123aa04642.jpg"
   },
   {
    "id": 189006,
@@ -352,7 +1211,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/2cd4b656ce87417c80acdd2b9d8a6646.jpg"
   },
   {
    "id": 189007,
@@ -362,7 +1222,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/3922762c88fa4932895198eb32197de3.jpg"
   },
   {
    "id": 189009,
@@ -372,7 +1233,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/02f2f95567074b71a52626d3a307add9.jpg"
   },
   {
    "id": 189011,
@@ -382,7 +1244,8 @@
    "publisher": "Image",
    "number": "18",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/b7b901ce82544040aa138a90b92b0cd2.jpg"
   },
   {
    "id": 189014,
@@ -392,7 +1255,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/e2adbc3001664f74b408605122045c8a.jpg"
   },
   {
    "id": 189252,
@@ -402,7 +1266,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/278f8b02d68149baa5623089b7b88881.jpg"
   },
   {
    "id": 189253,
@@ -412,7 +1277,8 @@
    "publisher": "Marvel",
    "number": "19",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/45b4541a7eb645d59488438fbe7c4687.jpg"
   },
   {
    "id": 189254,
@@ -422,7 +1288,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/aec9cf6525c34245acddfb8d71646e8d.jpg"
   },
   {
    "id": 189255,
@@ -432,7 +1299,8 @@
    "publisher": "Marvel",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/42c91e9d66964e34b20a0d9b9fd072f0.jpg"
   },
   {
    "id": 189256,
@@ -442,7 +1310,8 @@
    "publisher": "Marvel",
    "number": "14",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/84f5041e60694e24a74be881c7fc6334.jpg"
   },
   {
    "id": 189257,
@@ -452,7 +1321,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/c656a735a5d940ee94cbdc98649235b8.jpg"
   },
   {
    "id": 189258,
@@ -462,7 +1332,8 @@
    "publisher": "Marvel",
    "number": "1007",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/6f0c866b05f04767b0bc4922e2857124.jpg"
   },
   {
    "id": 189259,
@@ -472,7 +1343,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/56ba46e996204c78b122e92aea9f8722.jpg"
   },
   {
    "id": 189260,
@@ -482,7 +1354,8 @@
    "publisher": "Marvel",
    "number": "31",
    "cutoff": "2026-12-21",
-   "release": "2027-01-06"
+   "release": "2027-01-06",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/1bcc346770b241bab28684f64657a65e.jpg"
   },
   {
    "id": 187685,
@@ -492,7 +1365,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/10/24/f8949af85fb34ec4a0b8937b764cd3ff.jpg"
   },
   {
    "id": 188717,
@@ -502,7 +1376,8 @@
    "publisher": "DC",
    "number": "26",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/30/absolute-batman-26.jpg"
   },
   {
    "id": 189301,
@@ -512,7 +1387,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/16/082f177c940e4e8da61daf283e418866.jpg"
   },
   {
    "id": 189357,
@@ -522,7 +1398,8 @@
    "publisher": "DC",
    "number": "1106",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/a1cbafb7b6b7461b9d4538c92500e6b5.jpg"
   },
   {
    "id": 189358,
@@ -532,7 +1409,8 @@
    "publisher": "DC",
    "number": "9",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/2d36c9ba4f264a45a2e5b5cf7a2d10d4.jpg"
   },
   {
    "id": 189359,
@@ -542,7 +1420,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/5a9d12e4925249579a4b07f8378020f7.jpg"
   },
   {
    "id": 189360,
@@ -552,7 +1431,8 @@
    "publisher": "DC",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": null
   },
   {
    "id": 189361,
@@ -562,7 +1442,8 @@
    "publisher": "DC",
    "number": "25",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/6fee6405e59c43989fbcc1d39dcf1715.jpg"
   },
   {
    "id": 189362,
@@ -572,7 +1453,8 @@
    "publisher": "DC",
    "number": "24",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/gl-corps-24-fixed.jpg"
   },
   {
    "id": 189363,
@@ -582,7 +1464,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/9b71f849929e4920bfebaea167ab6d70.jpg"
   },
   {
    "id": 189364,
@@ -592,7 +1475,8 @@
    "publisher": "DC",
    "number": "21",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/15834ea94a134dfcb932c8500f83c74e.jpg"
   },
   {
    "id": 189365,
@@ -602,7 +1486,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/d6e9fb3ec9364304ab0555eac36d5576.jpg"
   },
   {
    "id": 189366,
@@ -612,7 +1497,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/b7e6f24421f649eba00095f19ef4f7dd.jpg"
   },
   {
    "id": 189367,
@@ -622,7 +1508,8 @@
    "publisher": "DC",
    "number": "10",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/a8ec287e0b9c45bf92d0c1edb2d753d8.jpg"
   },
   {
    "id": 189369,
@@ -632,7 +1519,8 @@
    "publisher": "Image",
    "number": "21",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/f4aad484d1a64d86a9a27819f4ff2ece.jpg"
   },
   {
    "id": 189371,
@@ -642,7 +1530,8 @@
    "publisher": "Image",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/daee66fc618c4f4bb6124dadef2d5090.jpg"
   },
   {
    "id": 189372,
@@ -652,7 +1541,8 @@
    "publisher": "Image",
    "number": "22",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/deadly-tales-gunslinger-22.jpg"
   },
   {
    "id": 189373,
@@ -662,7 +1552,8 @@
    "publisher": "Image",
    "number": "6",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/519828127279446fae55604ac6aafe4d.jpg"
   },
   {
    "id": 189375,
@@ -672,7 +1563,8 @@
    "publisher": "Image",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/b0b1fed451434c94a002d791bf32b7b5.jpg"
   },
   {
    "id": 189376,
@@ -682,7 +1574,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/e07fd1d7274a4d20a6ff35964163330d.jpg"
   },
   {
    "id": 189381,
@@ -692,7 +1585,8 @@
    "publisher": "Marvel",
    "number": "18",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/3398d8256239462b8ed04d00f2030b14.jpg"
   },
   {
    "id": 189382,
@@ -702,7 +1596,8 @@
    "publisher": "Marvel",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/7f0d3fc9bd4748b69c5766cdd6cef071.jpg"
   },
   {
    "id": 189383,
@@ -712,7 +1607,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/gambit-gone-5.jpg"
   },
   {
    "id": 189390,
@@ -722,7 +1618,8 @@
    "publisher": "Marvel",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/4442d419bbd44ac7b2704279eaad10ca.jpg"
   },
   {
    "id": 189391,
@@ -732,7 +1629,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/fd8b8140475c4b049c167e9004116111.jpg"
   },
   {
    "id": 189392,
@@ -742,7 +1640,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/f9d2ed2a935b4607b8e3e7152bb25f8e.jpg"
   },
   {
    "id": 189393,
@@ -752,7 +1651,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/63862a45050e415bb02fb526690424e2.jpg"
   },
   {
    "id": 189394,
@@ -762,7 +1662,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/5890db1c2f914d1d9232fe2590baa848.jpg"
   },
   {
    "id": 189395,
@@ -772,7 +1673,8 @@
    "publisher": "Marvel",
    "number": "41",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/ebc3cdbc291742518218072dc2f4d131.jpg"
   },
   {
    "id": 189396,
@@ -782,7 +1684,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/ab6a92a597ec44f8b4c351b3ae4d15e3.jpg"
   },
   {
    "id": 189397,
@@ -792,7 +1695,8 @@
    "publisher": "Marvel",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/e4d252ea8272413b9a6c7d1e63a61811.jpg"
   },
   {
    "id": 189398,
@@ -802,7 +1706,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/40c64304bbd843adafd675ea1023b834.jpg"
   },
   {
    "id": 189399,
@@ -812,7 +1717,8 @@
    "publisher": "Marvel",
    "number": "44",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/e97cdb6c1ce94035ab4289f1528b5b8c.jpg"
   },
   {
    "id": 189400,
@@ -822,7 +1728,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-13"
+   "release": "2027-01-13",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/41c2a66d324b4c52b6dfd642117fd2c5.jpg"
   },
   {
    "id": 145395,
@@ -832,7 +1739,8 @@
    "publisher": "Image",
    "number": "46",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2025/05/08/77c92581730044b6979d290e98cfaaed.jpg"
   },
   {
    "id": 173266,
@@ -842,7 +1750,8 @@
    "publisher": "Image",
    "number": "13",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/07/30/33e6597bdca84cf2b3e3108858df02cb.jpg"
   },
   {
    "id": 174672,
@@ -852,7 +1761,8 @@
    "publisher": "Image",
    "number": "38",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/19/0726IM0471.jpg"
   },
   {
    "id": 184977,
@@ -862,7 +1772,8 @@
    "publisher": "Image",
    "number": "15",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/09/23/cb9c81d954d840f397f74e785d116998.jpg"
   },
   {
    "id": 185215,
@@ -872,7 +1783,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/09/26/bc04a06c6e5e47e183fe6eabeacddb62.jpg"
   },
   {
    "id": 185480,
@@ -882,7 +1794,8 @@
    "publisher": "Image",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/09/28/0582ab89aff14cba9bc274989585dd08.jpg"
   },
   {
    "id": 185776,
@@ -892,7 +1805,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/03/43d9ae36a87e451fa01bbf372ac600fc.jpg"
   },
   {
    "id": 187732,
@@ -902,7 +1816,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/c6d378043d28434481026fe104535e48.jpg"
   },
   {
    "id": 187887,
@@ -912,7 +1827,8 @@
    "publisher": "Image",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/fdad924e56154f589159e92d9b7fe087.jpg"
   },
   {
    "id": 187892,
@@ -922,7 +1838,8 @@
    "publisher": "Image",
    "number": "382",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/5751ee1637ef4ab5964e60a2e37f0a5d.jpg"
   },
   {
    "id": 187902,
@@ -932,7 +1849,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/9d1333a88dc64f2aae4479912f0a5d26.jpg"
   },
   {
    "id": 187903,
@@ -942,7 +1860,8 @@
    "publisher": "DC",
    "number": "10",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/e473d0ec5a1a456ca337b244eba158d3.jpg"
   },
   {
    "id": 188957,
@@ -952,7 +1871,8 @@
    "publisher": "Image",
    "number": "62",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/king-spawn-62.jpg"
   },
   {
    "id": 189429,
@@ -962,7 +1882,8 @@
    "publisher": "Image",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/74a4397795eb4117abd016c3a243b3a4.jpg"
   },
   {
    "id": 189431,
@@ -972,7 +1893,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/02cb592bc4e1407886b3e6e59251051f.jpg"
   },
   {
    "id": 189432,
@@ -982,7 +1904,8 @@
    "publisher": "Image",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/b11c872fac6943e3be0d713fd67e6c70.jpg"
   },
   {
    "id": 189434,
@@ -992,7 +1915,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/614f75c16844450d9a17e1ff1b154a19.jpg"
   },
   {
    "id": 189435,
@@ -1002,7 +1926,8 @@
    "publisher": "Image",
    "number": "8",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/15e4b967be304ecfa19540fdbda97355.jpg"
   },
   {
    "id": 189436,
@@ -1012,7 +1937,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/innen-1.jpg"
   },
   {
    "id": 189437,
@@ -1022,7 +1948,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/d18e4ae5ff334bd58135f60072c8e85c.jpg"
   },
   {
    "id": 189438,
@@ -1032,7 +1959,8 @@
    "publisher": "Image",
    "number": "46",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/radiant-black-46.jpg"
   },
   {
    "id": 189439,
@@ -1042,7 +1970,8 @@
    "publisher": "Image",
    "number": "8",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/8732aa01b71a4dbbbaa9c07fdc6e1d50.jpg"
   },
   {
    "id": 189440,
@@ -1052,7 +1981,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/b346241cd9594f9584ff0dd715b61f44.jpg"
   },
   {
    "id": 189441,
@@ -1062,7 +1992,8 @@
    "publisher": "Image",
    "number": "59",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/98dd31595c8d477db0d477f3ef75ed0e.jpg"
   },
   {
    "id": 189443,
@@ -1072,7 +2003,8 @@
    "publisher": "Image",
    "number": "28",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/767654575b894ac2aa51d8e77a1213de.jpg"
   },
   {
    "id": 189444,
@@ -1082,7 +2014,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/9a7ed512c22941a5be9fdc7672a742aa.jpg"
   },
   {
    "id": 189445,
@@ -1092,7 +2025,8 @@
    "publisher": "DC",
    "number": "23",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/b8efa700aa83449cad31176ff91c37c3.jpg"
   },
   {
    "id": 189446,
@@ -1102,7 +2036,8 @@
    "publisher": "DC",
    "number": "59",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/35615c3774ac4d70b953b9748a6fda5d.jpg"
   },
   {
    "id": 189447,
@@ -1112,7 +2047,8 @@
    "publisher": "DC",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/d77dced1dab34490b4ceb8bbf29d9ddb.jpg"
   },
   {
    "id": 189448,
@@ -1122,7 +2058,8 @@
    "publisher": "DC",
    "number": "95",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/c3ac4a29f1ff492685eac3c8f290c15d.jpg"
   },
   {
    "id": 189449,
@@ -1132,7 +2069,8 @@
    "publisher": "DC",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/ba10b9790b654ee2b19e400a05fc963c.jpg"
   },
   {
    "id": 189450,
@@ -1142,7 +2080,8 @@
    "publisher": "DC",
    "number": "1117",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/05f85d799ae5408f8bdb68fbd2461707.jpg"
   },
   {
    "id": 189451,
@@ -1152,7 +2091,8 @@
    "publisher": "DC",
    "number": "12",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/8fcc2b97a1614a91b9b75eb2788c7f5e.jpg"
   },
   {
    "id": 189452,
@@ -1162,7 +2102,8 @@
    "publisher": "DC",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/d2fe6b2bfb6c4f39ad536fa28f322cc9.jpg"
   },
   {
    "id": 189453,
@@ -1172,7 +2113,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/78c92a7f653e484793feb268c651222e.jpg"
   },
   {
    "id": 189454,
@@ -1182,7 +2124,8 @@
    "publisher": "DC",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/4a3a365fc18040cf8cea4fd3452a8325.jpg"
   },
   {
    "id": 189455,
@@ -1192,7 +2135,8 @@
    "publisher": "DC",
    "number": "43",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/c79832fa25294399a8a130ee7b71e3b2.jpg"
   },
   {
    "id": 189456,
@@ -1202,7 +2146,8 @@
    "publisher": "DC",
    "number": "146",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/dc3ddbee2067455ebd3d7493b88bb67c.jpg"
   },
   {
    "id": 189457,
@@ -1212,7 +2157,8 @@
    "publisher": "DC",
    "number": "21",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/7aa67dd88f69479cb5fa8191e059728a.jpg"
   },
   {
    "id": 189458,
@@ -1222,7 +2168,8 @@
    "publisher": "DC",
    "number": "41",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/50c9de9f0dd74c8da988969aea728276.jpg"
   },
   {
    "id": 189459,
@@ -1232,7 +2179,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/ce10e55d180b454a81a57e2dfe07fd42.jpg"
   },
   {
    "id": 189460,
@@ -1242,7 +2190,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/0c8b9daa69664ae4ba9d673bf212774b.jpg"
   },
   {
    "id": 189461,
@@ -1252,7 +2201,8 @@
    "publisher": "Marvel",
    "number": "21",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/fantastic-four-21.jpg"
   },
   {
    "id": 189462,
@@ -1262,7 +2212,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/c38b44ce4d344035a15637914bff340c.jpg"
   },
   {
    "id": 189463,
@@ -1272,7 +2223,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/1b0ba403b9164826a4508814e69b532a.jpg"
   },
   {
    "id": 189464,
@@ -1282,7 +2234,8 @@
    "publisher": "Marvel",
    "number": "15",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/5d8316c33e2046cba4a16bc0251db877.jpg"
   },
   {
    "id": 189465,
@@ -1292,7 +2245,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/f38c7cfff6e14a4eaf4cffb2af90588d.jpg"
   },
   {
    "id": 189466,
@@ -1302,7 +2256,8 @@
    "publisher": "Marvel",
    "number": "6",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/77aefb4da580493a95ac65a4fd22d38e.jpg"
   },
   {
    "id": 189467,
@@ -1312,7 +2267,8 @@
    "publisher": "Marvel",
    "number": "13",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/punisher-13.jpg"
   },
   {
    "id": 189468,
@@ -1322,7 +2278,8 @@
    "publisher": "Marvel",
    "number": "8",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/spec-sm-8.jpg"
   },
   {
    "id": 189469,
@@ -1332,7 +2289,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/a8c40b3ded2449638af25a2744ca5092.jpg"
   },
   {
    "id": 189470,
@@ -1342,7 +2300,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/d42529f550d5460b83411296c5f899cc.jpg"
   },
   {
    "id": 189471,
@@ -1352,7 +2311,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/5cd0cd307c1b4cc0b87243b4cb4a3273.jpg"
   },
   {
    "id": 189472,
@@ -1362,7 +2322,8 @@
    "publisher": "Marvel",
    "number": "1008",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/f545dfeb12724d16ae99feab9c8a1da3.jpg"
   },
   {
    "id": 189473,
@@ -1372,7 +2333,8 @@
    "publisher": "Marvel",
    "number": "805",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/b7c52f9fe69f4a89a5ce534e9c0aac8b.jpg"
   },
   {
    "id": 189474,
@@ -1382,7 +2344,8 @@
    "publisher": "Marvel",
    "number": "42",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/12/05/uncanny-xmen-42-fixed.jpg"
   },
   {
    "id": 189475,
@@ -1392,7 +2355,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-20"
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/9b7a453cf67d436da553a8fc62243a9d.jpg"
   },
   {
    "id": 190310,
@@ -1402,7 +2366,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-01-26"
+   "release": "2027-01-26",
+   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-0e2bf0fe-a5b2-418c-90d8-f7b993e5fd64-0.jpg"
   },
   {
    "id": 185874,
@@ -1412,7 +2377,8 @@
    "publisher": "Image",
    "number": "12",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/10/05/7f746ce2a23b4ceb8242b2927659ca54.jpg"
   },
   {
    "id": 187716,
@@ -1422,7 +2388,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/10/25/1cdbc347f76e477f929d08154384afa8.jpg"
   },
   {
    "id": 187895,
@@ -1432,7 +2399,8 @@
    "publisher": "Image",
    "number": "41",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/10/27/cbf0697d0f8543ca8fcde614ab81cf9d.jpg"
   },
   {
    "id": 188241,
@@ -1442,7 +2410,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/04/c3f4afdf33674e779ed68a101ac396df.jpg"
   },
   {
    "id": 188830,
@@ -1452,7 +2421,8 @@
    "publisher": "DC",
    "number": "27",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/10/19961c4cf8814559ab5736226e1426a4.jpg"
   },
   {
    "id": 188952,
@@ -1462,7 +2432,8 @@
    "publisher": "Image",
    "number": "6",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/c6153c01e43c4564bdfdb160fd9f74d9.jpg"
   },
   {
    "id": 188963,
@@ -1472,7 +2443,8 @@
    "publisher": "Image",
    "number": "23",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/dc1e167217784cfe92ac0ae721413cea.jpg"
   },
   {
    "id": 188980,
@@ -1482,7 +2454,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/beeef3c22c9a42bf8ea77170dd940e98.jpg"
   },
   {
    "id": 188992,
@@ -1492,7 +2465,8 @@
    "publisher": "DC",
    "number": "7",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/100-bullets-anger-7.jpg"
   },
   {
    "id": 189370,
@@ -1502,7 +2476,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/275e2d5e01ce4f51884be2e989d265ee.jpg"
   },
   {
    "id": 189374,
@@ -1512,7 +2487,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/19/30e8f67f6b0147b18ae035b35d5ddc20.jpg"
   },
   {
    "id": 189994,
@@ -1522,7 +2498,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/58fa28aea4f14904b9f230edafbda376.jpg"
   },
   {
    "id": 189995,
@@ -1532,7 +2509,8 @@
    "publisher": "Image",
    "number": "30",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/39f90d64631a44808141833afbf55dc7.jpg"
   },
   {
    "id": 189996,
@@ -1542,7 +2520,8 @@
    "publisher": "Image",
    "number": "13",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/5975c2b35f114271a5cdd6125ab199e8.jpg"
   },
   {
    "id": 189997,
@@ -1552,7 +2531,8 @@
    "publisher": "Image",
    "number": "62",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/59b78340346d4c06a53c0d66fe3c8214.jpg"
   },
   {
    "id": 189998,
@@ -1562,7 +2542,8 @@
    "publisher": "Image",
    "number": "15",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/186163813cdc470aacb650f3b8cc12c1.jpg"
   },
   {
    "id": 189999,
@@ -1572,7 +2553,8 @@
    "publisher": "Image",
    "number": "8",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/91ef00cd3bb54a1182542fb709a547c5.jpg"
   },
   {
    "id": 190000,
@@ -1582,7 +2564,8 @@
    "publisher": "Image",
    "number": "8",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/56d42b2508d0494f880a6397e50c588a.jpg"
   },
   {
    "id": 190001,
@@ -1592,7 +2575,8 @@
    "publisher": "Image",
    "number": "285",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/e246f517a55248c2be96c0f138e908cc.jpg"
   },
   {
    "id": 190003,
@@ -1602,7 +2586,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/760aa6b904f44d29bc3892deb31433b4.jpg"
   },
   {
    "id": 190004,
@@ -1612,7 +2597,8 @@
    "publisher": "Image",
    "number": "16",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/9da3b8513f0442a092c394294f23f490.jpg"
   },
   {
    "id": 190007,
@@ -1622,7 +2608,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/70a1e5af96064fd58929cdcd8f46a7f5.jpg"
   },
   {
    "id": 190009,
@@ -1632,7 +2619,8 @@
    "publisher": "Image",
    "number": "9",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/08c956bcb9a4481db968dabfbd752a97.jpg"
   },
   {
    "id": 190010,
@@ -1642,7 +2630,8 @@
    "publisher": "DC",
    "number": "28",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/b97103c1bca143ada01569e9db02d2d6.jpg"
   },
   {
    "id": 190011,
@@ -1652,7 +2641,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/2a3e73bf528b479d8fec3d58d25a5675.jpg"
   },
   {
    "id": 190012,
@@ -1662,7 +2652,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/332e5db8629a420a971ebb8e509e8144.jpg"
   },
   {
    "id": 190013,
@@ -1672,7 +2663,8 @@
    "publisher": "DC",
    "number": "43",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/8d43c9f1ee6c4efe8c2d2a2bea4067f1.jpg"
   },
   {
    "id": 190014,
@@ -1682,7 +2674,8 @@
    "publisher": "DC",
    "number": "70",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/451545793afd4e8fbda13f8e187d8857.jpg"
   },
   {
    "id": 190015,
@@ -1692,7 +2685,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/6a0354996ac8463f9313ed93b2f7b7e7.jpg"
   },
   {
    "id": 190016,
@@ -1702,7 +2696,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/32eee9e663b449b68f1337b203453865.jpg"
   },
   {
    "id": 190017,
@@ -1712,7 +2707,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": null
   },
   {
    "id": 190018,
@@ -1722,7 +2718,8 @@
    "publisher": "DC",
    "number": "46",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/fe86d7e84dd14343a0ad4089242f3404.jpg"
   },
   {
    "id": 190019,
@@ -1732,7 +2729,8 @@
    "publisher": "DC",
    "number": "41",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/51f1778ade12497c94c724eb0027df89.jpg"
   },
   {
    "id": 190020,
@@ -1742,7 +2740,8 @@
    "publisher": "DC",
    "number": "10",
    "cutoff": "2027-01-04",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/cf609247a6dd4adbbfefb6ce80e2d2c3.jpg"
   },
   {
    "id": 190021,
@@ -1752,7 +2751,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/93a5c2288fd94010b9ce681b1694e383.jpg"
   },
   {
    "id": 190022,
@@ -1762,7 +2762,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/0fdc7e858fc645338c572af40603c0f8.jpg"
   },
   {
    "id": 190023,
@@ -1772,7 +2773,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/friendly-mj-3.jpg"
   },
   {
    "id": 190024,
@@ -1782,7 +2784,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/5ee1f2e8c89148e9b2c33e193ce2261c.jpg"
   },
   {
    "id": 190025,
@@ -1792,7 +2795,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/5327fa3553844975bfc413ed583c0f48.jpg"
   },
   {
    "id": 190026,
@@ -1802,7 +2806,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/1a606e84c89a475699c213caff0d73b0.jpg"
   },
   {
    "id": 190027,
@@ -1812,7 +2817,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/3f115db50f414bd68e8872bbd380abfc.jpg"
   },
   {
    "id": 190028,
@@ -1822,7 +2828,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/dcc93a93f3e54885a9aac7cadacc537f.jpg"
   },
   {
    "id": 190029,
@@ -1832,7 +2839,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/dc12f21599714d40acc7474727c1e6f8.jpg"
   },
   {
    "id": 190030,
@@ -1842,7 +2850,8 @@
    "publisher": "Marvel",
    "number": "2",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/76bd53a393fd4abe873406ee4aaae399.jpg"
   },
   {
    "id": 190031,
@@ -1852,7 +2861,8 @@
    "publisher": "Marvel",
    "number": "3",
    "cutoff": "2026-12-21",
-   "release": "2027-01-27"
+   "release": "2027-01-27",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/2a3eb19789834007881b81346e21c887.jpg"
   },
   {
    "id": 187645,
@@ -1862,7 +2872,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/10/24/c19ca13df3464607b7d1be778ca0fe60.jpg"
   },
   {
    "id": 188714,
@@ -1872,7 +2883,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/11/09/large-6974537.jpg"
   },
   {
    "id": 188993,
@@ -1882,7 +2894,8 @@
    "publisher": "DC",
    "number": "22",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": null
   },
   {
    "id": 190221,
@@ -1892,7 +2905,8 @@
    "publisher": "Image",
    "number": "3",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/03/815c794c85a44456a5e59db934320c79.jpg"
   },
   {
    "id": 190409,
@@ -1902,7 +2916,8 @@
    "publisher": "Marvel",
    "number": "45",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/05/xmen-45.jpg"
   },
   {
    "id": 190527,
@@ -1912,7 +2927,8 @@
    "publisher": "DC",
    "number": "28",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/848ac383dd3147989a3335bc8d310200.jpg"
   },
   {
    "id": 190528,
@@ -1922,7 +2938,8 @@
    "publisher": "DC",
    "number": "28",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/8cedb4574c65411cbada74efaea353c6.jpg"
   },
   {
    "id": 190529,
@@ -1932,7 +2949,8 @@
    "publisher": "DC",
    "number": "18",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/80b959f629f84efca2609f195cd1e79a.jpg"
   },
   {
    "id": 190530,
@@ -1942,7 +2960,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/5474142a449e4ca99b22f98fb81a8d8e.jpg"
   },
   {
    "id": 190531,
@@ -1952,7 +2971,8 @@
    "publisher": "DC",
    "number": "2",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/e6cab772cce040ada041a5d3429b3b21.jpg"
   },
   {
    "id": 190532,
@@ -1962,7 +2982,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/217749258e184ec59d3dd5a34d22213b.jpg"
   },
   {
    "id": 190533,
@@ -1972,7 +2993,8 @@
    "publisher": "DC",
    "number": "52",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/27c010ec2cb94a71bbcb827a3de7649e.jpg"
   },
   {
    "id": 190534,
@@ -1982,7 +3004,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/12929d4ba81f477c9cfeeefe5cd6bab0.jpg"
   },
   {
    "id": 190535,
@@ -1992,7 +3015,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": null
   },
   {
    "id": 190537,
@@ -2002,7 +3026,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/d5a9c1d2d88e40ddb62527e8c44ffe1e.jpg"
   },
   {
    "id": 190538,
@@ -2012,7 +3037,8 @@
    "publisher": "Image",
    "number": "63",
    "cutoff": "2027-01-04",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/king-spawn-63.jpg"
   },
   {
    "id": 190539,
@@ -2022,7 +3048,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/31e2f0e33405477caba6a3b6a8e86ad8.jpg"
   },
   {
    "id": 190541,
@@ -2032,7 +3059,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-04",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/bfcf31ee5c4c41698d893d104909c697.jpg"
   },
   {
    "id": 190542,
@@ -2042,7 +3070,8 @@
    "publisher": "Image",
    "number": "19",
    "cutoff": "2027-01-11",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/4b887d0d519e4743b19cf256298250a0.jpg"
   },
   {
    "id": 190544,
@@ -2052,7 +3081,8 @@
    "publisher": "Marvel",
    "number": "20",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/9b9ba6e0f7b84e33ac1d582569bcf94f.jpg"
   },
   {
    "id": 190545,
@@ -2062,7 +3092,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/ed7be9c99ca2409cb7310a2a5c28d4d7.jpg"
   },
   {
    "id": 190546,
@@ -2072,7 +3103,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/ecafaf25aa914dc0b805d64b72e90f9d.jpg"
   },
   {
    "id": 190547,
@@ -2082,7 +3114,8 @@
    "publisher": "Marvel",
    "number": "13",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/ms-mk-13.jpg"
   },
   {
    "id": 190548,
@@ -2092,7 +3125,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/5b68f3e5a930452aa09d536a08700c93.jpg"
   },
   {
    "id": 190549,
@@ -2102,7 +3136,8 @@
    "publisher": "Marvel",
    "number": "1009",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/db003da9e2b1469a8698452e0e9ebe22.jpg"
   },
   {
    "id": 190550,
@@ -2112,7 +3147,8 @@
    "publisher": "Marvel",
    "number": "13",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/79c8ea1332974b699fa3f7be77925c54.jpg"
   },
   {
    "id": 190551,
@@ -2122,7 +3158,8 @@
    "publisher": "Marvel",
    "number": "32",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/092c235510df41ccae013272061d1d79.jpg"
   },
   {
    "id": 190552,
@@ -2132,7 +3169,8 @@
    "publisher": "Marvel",
    "number": "11",
    "cutoff": "2026-12-21",
-   "release": "2027-02-03"
+   "release": "2027-02-03",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/9e8cdfd0b84b4542b1328d828f6aa74d.jpg"
   },
   {
    "id": 190235,
@@ -2142,7 +3180,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-02-09"
+   "release": "2027-02-09",
+   "image": "https://static.metron.cloud/media/issue/2026/12/03/publisher-cover-9781302972875.jpg"
   },
   {
    "id": 190060,
@@ -2152,7 +3191,8 @@
    "publisher": "DC",
    "number": "604",
    "cutoff": "2026-12-21",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/11/27/dfbf6c3944884e36910fcf9d71100520.jpg"
   },
   {
    "id": 190139,
@@ -2162,7 +3202,8 @@
    "publisher": "DC",
    "number": "27",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/11/30/c866d58df4264bb6be8209dfbd59f2ce.jpg"
   },
   {
    "id": 190481,
@@ -2172,7 +3213,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/09/23d1f8a81f6d42cfb6ef25e3c29efdf5.jpg"
   },
   {
    "id": 190506,
@@ -2182,7 +3224,8 @@
    "publisher": "DC",
    "number": "11",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/09/7c3ddcc75beb42eab6993dfe0320fa5e.jpg"
   },
   {
    "id": 190526,
@@ -2192,7 +3235,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/noir-A-hires.jpg"
   },
   {
    "id": 191238,
@@ -2202,7 +3246,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/20/large-9281774.jpg"
   },
   {
    "id": 191499,
@@ -2212,7 +3257,8 @@
    "publisher": "DC",
    "number": "1107",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/action-comic-1107.jpg"
   },
   {
    "id": 191500,
@@ -2222,7 +3268,8 @@
    "publisher": "DC",
    "number": "10",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/0099d14588364667965e510af2b235fd.jpg"
   },
   {
    "id": 191501,
@@ -2232,7 +3279,8 @@
    "publisher": "DC",
    "number": "26",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/d334e03842d644dda66a1172eb2a2322.jpg"
   },
   {
    "id": 191502,
@@ -2242,7 +3290,8 @@
    "publisher": "DC",
    "number": "25",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/02644193438d4bf7977f2b6dd3a5d19b.jpg"
   },
   {
    "id": 191503,
@@ -2252,7 +3301,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/94a78cf0c19045cf95ad573d56d08ec8.jpg"
   },
   {
    "id": 191504,
@@ -2262,7 +3312,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/63a477405dab4293a30ad08194694730.jpg"
   },
   {
    "id": 191505,
@@ -2272,7 +3323,8 @@
    "publisher": "DC",
    "number": "22",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/3d9c5a077fa743b984a019bb18bd26cc.jpg"
   },
   {
    "id": 191506,
@@ -2282,7 +3334,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/e024a59b49d54df7bff29d0547de6d4f.jpg"
   },
   {
    "id": 191507,
@@ -2292,7 +3345,8 @@
    "publisher": "DC",
    "number": "6",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/11022569f39d412ba263547116e13b34.jpg"
   },
   {
    "id": 191508,
@@ -2302,7 +3356,8 @@
    "publisher": "Image",
    "number": "22",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/60c4cf7c54394a1f8faacc76b2e3afb2.jpg"
   },
   {
    "id": 191509,
@@ -2312,7 +3367,8 @@
    "publisher": "Image",
    "number": "23",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/7ee3039c3b404ce180732677d52fe2dd.jpg"
   },
   {
    "id": 191510,
@@ -2322,7 +3378,8 @@
    "publisher": "Image",
    "number": "1",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/electric-smoke-1.jpg"
   },
   {
    "id": 191513,
@@ -2332,7 +3389,8 @@
    "publisher": "Image",
    "number": "11",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/3ff01ca8d2aa43658ab46538be0859c2.jpg"
   },
   {
    "id": 191514,
@@ -2342,7 +3400,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/741b610be7424d4ea8fbbdd09f4de6b4.jpg"
   },
   {
    "id": 191515,
@@ -2352,7 +3411,8 @@
    "publisher": "Image",
    "number": "3",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/31b045bffdc9452f8d47f0d00a5403a5.jpg"
   },
   {
    "id": 191516,
@@ -2362,7 +3422,8 @@
    "publisher": "Image",
    "number": "2",
    "cutoff": "2027-01-18",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/70c53b3f6f184e5f9c5647a8ca75f1c8.jpg"
   },
   {
    "id": 191518,
@@ -2372,7 +3433,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/9fa0608058ef4fd38c4085da1a533615.jpg"
   },
   {
    "id": 191519,
@@ -2382,7 +3444,8 @@
    "publisher": "Marvel",
    "number": "19",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/2c0be9332e444fce80a0ea012cb676f2.jpg"
   },
   {
    "id": 191520,
@@ -2392,7 +3455,8 @@
    "publisher": "Marvel",
    "number": "8",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/0aaf21a038a849358769b1054045921b.jpg"
   },
   {
    "id": 191521,
@@ -2402,7 +3466,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/7079b0e387874225b6597141b15a696d.jpg"
   },
   {
    "id": 191522,
@@ -2412,7 +3477,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/83d70e5747d5488b9b9184705bfec13b.jpg"
   },
   {
    "id": 191523,
@@ -2422,7 +3488,8 @@
    "publisher": "Marvel",
    "number": "14",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/694175381d484ba4b8e7605e6cae9bd6.jpg"
   },
   {
    "id": 191524,
@@ -2432,7 +3499,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/46972edaa67d4236afec5aacd0752a38.jpg"
   },
   {
    "id": 191525,
@@ -2442,7 +3510,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/6a8f3e8ecb5f4fdbbbaa0de5084f8395.jpg"
   },
   {
    "id": 191526,
@@ -2452,7 +3521,8 @@
    "publisher": "Marvel",
    "number": "43",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/d4d92b16f7af45e798cbf7f198fd45d5.jpg"
   },
   {
    "id": 191527,
@@ -2462,7 +3532,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/e1f9cef607f3437385d1da0114453005.jpg"
   },
   {
    "id": 191528,
@@ -2472,7 +3543,8 @@
    "publisher": "Marvel",
    "number": "4",
    "cutoff": "2027-01-11",
-   "release": "2027-02-10"
+   "release": "2027-02-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/5f21354e3a26496aaa883bcaf90a557b.jpg"
   },
   {
    "id": 150493,
@@ -2482,7 +3554,8 @@
    "publisher": "Image",
    "number": "47",
    "cutoff": "2027-01-25",
-   "release": "2027-02-17"
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2025/07/21/77ad35033ad641eb898205fa2ee59088.jpg"
   },
   {
    "id": 188981,
@@ -2492,7 +3565,8 @@
    "publisher": "Marvel",
    "number": "5",
    "cutoff": null,
-   "release": "2027-02-17"
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/11/12/734b736f905c48fa82ef3443ef94c31b.jpg"
   },
   {
    "id": 190419,
@@ -2502,7 +3576,8 @@
    "publisher": "DC",
    "number": "7",
    "cutoff": "2027-01-25",
-   "release": "2027-02-17"
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/05/6a5eb6f3b79f4ab98d573f72b028ecc9.jpg"
   },
   {
    "id": 190410,
@@ -2512,7 +3587,8 @@
    "publisher": "Marvel",
    "number": "46",
    "cutoff": "2027-01-25",
-   "release": "2027-02-24"
+   "release": "2027-02-24",
+   "image": "https://static.metron.cloud/media/issue/2026/12/05/8678166176574fbe98678d269a289def.jpg"
   },
   {
    "id": 191581,
@@ -2522,7 +3598,8 @@
    "publisher": "Image",
    "number": "10",
    "cutoff": "2027-02-01",
-   "release": "2027-02-24"
+   "release": "2027-02-24",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/649a016c66334c4f97b00ccb35ee345e.jpg"
   },
   {
    "id": 187646,
@@ -2532,7 +3609,8 @@
    "publisher": "Image",
    "number": "5",
    "cutoff": "2027-02-08",
-   "release": "2027-03-03"
+   "release": "2027-03-03",
+   "image": "https://static.metron.cloud/media/issue/2026/10/24/01a23dfd48814c29a815c5a5280b463a.jpg"
   },
   {
    "id": 191204,
@@ -2542,7 +3620,8 @@
    "publisher": "Image",
    "number": "26",
    "cutoff": "2027-02-15",
-   "release": "2027-03-10"
+   "release": "2027-03-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/20/large-1448743.jpg"
   },
   {
    "id": 191850,
@@ -2552,7 +3631,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-03-10"
+   "release": "2027-03-10",
+   "image": "https://static.metron.cloud/media/issue/2026/12/28/meals-x-men-cover-A.webp"
   },
   {
    "id": 190234,
@@ -2562,7 +3642,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-03-16"
+   "release": "2027-03-16",
+   "image": "https://static.metron.cloud/media/issue/2026/12/03/publisher-cover-9781302971588.jpg"
   },
   {
    "id": 191205,
@@ -2572,7 +3653,8 @@
    "publisher": "Image",
    "number": "23",
    "cutoff": "2027-02-22",
-   "release": "2027-03-17"
+   "release": "2027-03-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/20/large-9752176.jpg"
   },
   {
    "id": 190233,
@@ -2582,7 +3664,8 @@
    "publisher": "Marvel",
    "number": "1",
    "cutoff": null,
-   "release": "2027-03-23"
+   "release": "2027-03-23",
+   "image": "https://static.metron.cloud/media/issue/2026/12/03/publisher-cover-9781302971595.jpg"
   },
   {
    "id": 191582,
@@ -2592,7 +3675,8 @@
    "publisher": "Image",
    "number": "11",
    "cutoff": "2027-03-01",
-   "release": "2027-03-24"
+   "release": "2027-03-24",
+   "image": "https://static.metron.cloud/media/issue/2026/12/25/5ba0cae43528450caca0b9773357db58.jpg"
   },
   {
    "id": 190560,
@@ -2602,7 +3686,8 @@
    "publisher": "DC",
    "number": "1",
    "cutoff": null,
-   "release": "2027-04-07"
+   "release": "2027-04-07",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/dc-0.jpg"
   },
   {
    "id": 188829,
@@ -2612,7 +3697,8 @@
    "publisher": "DC",
    "number": "5",
    "cutoff": null,
-   "release": "2027-06-22"
+   "release": "2027-06-22",
+   "image": "https://static.metron.cloud/media/issue/2026/11/10/30c41230964f47a799fedfd9c9e5db0b.jpg"
   },
   {
    "id": 130955,
@@ -2622,7 +3708,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": null,
-   "release": "2027-06-30"
+   "release": "2027-06-30",
+   "image": "https://static.metron.cloud/media/issue/2024/11/07/f8ce82f4b4974c599023ed07c657b062.jpg"
   },
   {
    "id": 130957,
@@ -2632,7 +3719,8 @@
    "publisher": "Image",
    "number": "4",
    "cutoff": null,
-   "release": "2027-06-30"
+   "release": "2027-06-30",
+   "image": "https://static.metron.cloud/media/issue/2024/11/07/119548ac935f4adb9cc5377ed7da0e1c.jpg"
   },
   {
    "id": 158517,
@@ -2642,7 +3730,8 @@
    "publisher": "Image",
    "number": "7",
    "cutoff": null,
-   "release": "2027-06-30"
+   "release": "2027-06-30",
+   "image": "https://static.metron.cloud/media/issue/2025/12/09/c4bf030ce07a41c0b8f759a8b17d16f5.jpg"
   }
  ]
 }
