@@ -67,22 +67,23 @@ try {
   const token = await getToken();
   if (!token) throw new Error("No token given.");
   const started = new Date(), today = iso(started);
+  const since = iso(new Date(started.getTime() - 14 * 864e5));       // recent releases feed the delivery screen
   let old = null;
   try { old = JSON.parse(await readFile(OUT, "utf8")); } catch {}
   const age = d => (started - new Date(d)) / 864e5;
-  const full = process.argv.includes("--full") || !old?.synced || !old.issues?.every(i => i.id) || !(age(old.full) < FULL_EVERY_DAYS - 0.5);
+  const full = process.argv.includes("--full") || !old?.synced || !old.issues?.every(i => i.id && "image" in i) || !(age(old.full) < FULL_EVERY_DAYS - 0.5);
   const known = new Map(full ? [] : old.issues.map(i => [i.id, i]));
   for (const publisher of PUBLISHERS) {
     const q = new URLSearchParams({ publisher_name: publisher });
     // Full copy: everything still to be released. Daily: anything edited since the
     // last run (with a day of overlap), including issues that lost or moved their date.
-    if (full) q.set("store_date_range_after", today);
+    if (full) q.set("store_date_range_after", since);
     else q.set("modified_gt", new Date(new Date(old.synced) - 864e5).toISOString());
     if (!full) q.set("cover_date_range_after", iso(new Date(started - 45 * 864e5)));
     let n = 0;
     await pages(q, token, i => {
-        if (!i.store_date || i.store_date < today) { known.delete(i.id); return; }
-        known.set(i.id, { id: i.id, series_id: i.series.id, series: i.series.name, year: i.series.year_began, publisher: publisher.replace(" Comics", ""), number: i.number, cutoff: known.get(i.id)?.cutoff ?? null, release: i.store_date });
+        if (!i.store_date || i.store_date < since) { known.delete(i.id); return; }
+        known.set(i.id, { id: i.id, series_id: i.series.id, series: i.series.name, year: i.series.year_began, publisher: publisher.replace(" Comics", ""), number: i.number, cutoff: known.get(i.id)?.cutoff ?? null, release: i.store_date, image: i.image || null });
         n++;
     });
     console.log(`${publisher}: ${n} ${full ? "issues" : "new or changed"}`);
@@ -102,7 +103,7 @@ try {
     await pages(q, token, i => { const k = known.get(i.id); if (k) k.cutoff = back(7); });
   }
   const horizon = iso(new Date(started.getTime() + 200 * 864e5));   // skip far-off placeholder dates
-  const issues = [...known.values()].filter(i => i.release >= today && i.release <= horizon).sort((a, b) => a.release.localeCompare(b.release) || a.id - b.id);
+  const issues = [...known.values()].filter(i => i.release >= since && i.release <= horizon).sort((a, b) => a.release.localeCompare(b.release) || a.id - b.id);
   if (!issues.length) throw new Error("Metron returned no upcoming issues, so nothing was saved.");
   if (full && old?.issues?.length > 60 && issues.length < old.issues.length / 2) throw new Error(`The list shrank from ${old.issues.length} to ${issues.length} issues, so the old one was kept. If that is right, delete ${OUT} and run again.`);
   await writeFile(OUT + ".tmp", JSON.stringify({ source: "Metron (metron.cloud), CC BY-SA 4.0", fetched: today, synced: started.toISOString(), full: full ? started.toISOString() : old.full, issues }, null, 1));

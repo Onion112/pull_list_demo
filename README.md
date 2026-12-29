@@ -14,4 +14,4 @@ A clickable demo of a comic shop's own pull list, with real upcoming releases fr
 
 Visitors never call Metron. Most days the script makes about 4 to 6 requests, and once a week 20 to 30 for a full copy.
 
-Comic data: Metron, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Comic data: Metron, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cover images are linked from Metron, are not covered by that licence, and belong to their publishers and creators.
