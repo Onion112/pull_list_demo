@@ -95,7 +95,14 @@ try {
     const q = new URLSearchParams({ foc_date_range_after: iso(day(0)), foc_date_range_before: iso(day(6)) });
     await pages(q, token, i => { const k = known.get(i.id); if (k) k.cutoff = iso(day(0)); });
   }
-  const issues = [...known.values()].filter(i => i.release >= today).sort((a, b) => a.release.localeCompare(b.release) || a.id - b.id);
+  // Comics still to come whose cutoff has already passed: mark them closed.
+  if (full) {
+    const back = n => iso(new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() - n));
+    const q = new URLSearchParams({ foc_date_range_after: back(180), foc_date_range_before: back(1), store_date_range_after: today });
+    await pages(q, token, i => { const k = known.get(i.id); if (k) k.cutoff = back(7); });
+  }
+  const horizon = iso(new Date(started.getTime() + 200 * 864e5));   // skip far-off placeholder dates
+  const issues = [...known.values()].filter(i => i.release >= today && i.release <= horizon).sort((a, b) => a.release.localeCompare(b.release) || a.id - b.id);
   if (!issues.length) throw new Error("Metron returned no upcoming issues, so nothing was saved.");
   if (full && old?.issues?.length > 60 && issues.length < old.issues.length / 2) throw new Error(`The list shrank from ${old.issues.length} to ${issues.length} issues, so the old one was kept. If that is right, delete ${OUT} and run again.`);
   await writeFile(OUT + ".tmp", JSON.stringify({ source: "Metron (metron.cloud), CC BY-SA 4.0", fetched: today, synced: started.toISOString(), full: full ? started.toISOString() : old.full, issues }, null, 1));

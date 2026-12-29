@@ -25,6 +25,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main                   # always start from the newest list
       - uses: actions/setup-node@v7
         with:
           node-version: 22
