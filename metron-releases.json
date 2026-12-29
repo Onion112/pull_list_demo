@@ -1,0 +1,2658 @@
+{
+ "source": "Metron (metron.cloud), CC BY-SA 4.0",
+ "fetched": "2026-12-29",
+ "synced": "2026-12-29T19:49:02.118Z",
+ "full": "2026-12-29T19:49:02.118Z",
+ "issues": [
+  {
+   "id": 188953,
+   "series_id": 16670,
+   "series": "Crimes Against Nature",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188954,
+   "series_id": 13276,
+   "series": "DIE: Loaded",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "12",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188955,
+   "series_id": 13283,
+   "series": "Final Boss",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "12",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188956,
+   "series_id": 4249,
+   "series": "Gunslinger",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "61",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188958,
+   "series_id": 15889,
+   "series": "M1: Monster Racing League",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188959,
+   "series_id": 15446,
+   "series": "Red Roots",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188960,
+   "series_id": 5334,
+   "series": "Savage Dragon",
+   "year": 1993,
+   "publisher": "Image",
+   "number": "284",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188961,
+   "series_id": 16231,
+   "series": "That Texas Blood: Hell Comes to Allison Ranch",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188962,
+   "series_id": 16464,
+   "series": "The Last Driver",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188965,
+   "series_id": 17610,
+   "series": "Jean Grey",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188966,
+   "series_id": 14960,
+   "series": "Marc Spector: Moon Knight",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "11",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188967,
+   "series_id": 18173,
+   "series": "The Amazing Spider-Man: Symbie",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188968,
+   "series_id": 16923,
+   "series": "Venom",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188969,
+   "series_id": 16924,
+   "series": "Wolverine: Paradise",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 188970,
+   "series_id": 18174,
+   "series": "Marvel Winter Break Special 2026",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2026-12-30"
+  },
+  {
+   "id": 190314,
+   "series_id": 18389,
+   "series": "Alien: King Killer",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-05"
+  },
+  {
+   "id": 190315,
+   "series_id": 18390,
+   "series": "Uncanny X-Men by Gail Simone",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-05"
+  },
+  {
+   "id": 130958,
+   "series_id": 8274,
+   "series": "Dead Eyes: The Empty Frames",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185476,
+   "series_id": 16463,
+   "series": "Bug Wars: The Coming of The Wardoom",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185775,
+   "series_id": 16622,
+   "series": "Exquisite Corpses: Fox Mask Killer",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185781,
+   "series_id": 16595,
+   "series": "Hammerfist",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185859,
+   "series_id": 10959,
+   "series": "Absolute Green Lantern",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "21",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185877,
+   "series_id": 11736,
+   "series": "The Curse of Sherlee Johnson",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 185889,
+   "series_id": 15370,
+   "series": "X-Men United",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "10",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 187894,
+   "series_id": 13692,
+   "series": "The Darkness",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "10",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188964,
+   "series_id": 14687,
+   "series": "White Sky",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188994,
+   "series_id": 8746,
+   "series": "Absolute Superman",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "27",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188995,
+   "series_id": 8747,
+   "series": "Batgirl",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "27",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188996,
+   "series_id": 12829,
+   "series": "Batman",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "17",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188997,
+   "series_id": 18179,
+   "series": "Hide Nor Hair",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188998,
+   "series_id": 16895,
+   "series": "Jonah Hex and the Shadow of Death",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 188999,
+   "series_id": 3395,
+   "series": "Poison Ivy",
+   "year": 2022,
+   "publisher": "DC",
+   "number": "51",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189000,
+   "series_id": 16593,
+   "series": "Superman: The Stranger",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189001,
+   "series_id": 16896,
+   "series": "The Demon",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189006,
+   "series_id": 17625,
+   "series": "Mirka Andolfo's Merciless",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189007,
+   "series_id": 16602,
+   "series": "Tales of Wonder",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189009,
+   "series_id": 18181,
+   "series": "The Lost Bones of Lake Totem",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189011,
+   "series_id": 8082,
+   "series": "The Power Fantasy",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "18",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189014,
+   "series_id": 18182,
+   "series": "The Territory",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189252,
+   "series_id": 16633,
+   "series": "Black Panther / Namor: Doomed",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189253,
+   "series_id": 12309,
+   "series": "Captain America",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "19",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189254,
+   "series_id": 18223,
+   "series": "Challenges of Doom: Magneto",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189255,
+   "series_id": 15781,
+   "series": "Doomquest",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189256,
+   "series_id": 14660,
+   "series": "Iron Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "14",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189257,
+   "series_id": 16637,
+   "series": "Marvel Zombies: War Zone",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189258,
+   "series_id": 10958,
+   "series": "The Amazing Spider-Man",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "1007",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189259,
+   "series_id": 16692,
+   "series": "The Amazing Venom",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 189260,
+   "series_id": 8331,
+   "series": "Wolverine",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "31",
+   "cutoff": null,
+   "release": "2027-01-06"
+  },
+  {
+   "id": 187685,
+   "series_id": 17836,
+   "series": "In Good Hands With Bad Company",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 188717,
+   "series_id": 8477,
+   "series": "Absolute Batman",
+   "year": 2024,
+   "publisher": "DC",
+   "number": "26",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189301,
+   "series_id": 18236,
+   "series": "Immortal Soldiers",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189357,
+   "series_id": 64,
+   "series": "Action Comics",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "1106",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189358,
+   "series_id": 15616,
+   "series": "Barbara Gordon: Breakout",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189359,
+   "series_id": 16324,
+   "series": "Batman & Robin: Year One – Dynamic Duos",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189360,
+   "series_id": 14789,
+   "series": "Bleeding Hearts",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189361,
+   "series_id": 15367,
+   "series": "Emperor Aquaman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "25",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189362,
+   "series_id": 9867,
+   "series": "Green Lantern Corps",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "24",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189363,
+   "series_id": 16591,
+   "series": "Legion of Super-Heroes",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189364,
+   "series_id": 11642,
+   "series": "Supergirl",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "21",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189365,
+   "series_id": 16594,
+   "series": "Teen Titans",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189366,
+   "series_id": 16592,
+   "series": "The Doom Patrol",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189367,
+   "series_id": 15422,
+   "series": "The Fury of Firestorm",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189369,
+   "series_id": 11643,
+   "series": "Blood & Thunder",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "21",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189371,
+   "series_id": 14495,
+   "series": "D'Orc",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189372,
+   "series_id": 9686,
+   "series": "Deadly Tales of the Gunslinger",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "22",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189373,
+   "series_id": 16347,
+   "series": "Death Vigil",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "6",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189375,
+   "series_id": 15564,
+   "series": "Odin",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189376,
+   "series_id": 17837,
+   "series": "The Princess Murders",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189381,
+   "series_id": 12746,
+   "series": "Black Cat",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "18",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189382,
+   "series_id": 15328,
+   "series": "Daredevil",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189383,
+   "series_id": 16665,
+   "series": "Gambit Gone",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189390,
+   "series_id": 14960,
+   "series": "Marc Spector: Moon Knight",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189391,
+   "series_id": 17629,
+   "series": "Maximum X-Men",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189392,
+   "series_id": 16885,
+   "series": "Midnight Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189393,
+   "series_id": 18253,
+   "series": "Star Wars / Marvel: Hope Assembles",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189394,
+   "series_id": 18254,
+   "series": "The Fantastic Four: First Foes – The Wizard",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189395,
+   "series_id": 8106,
+   "series": "Uncanny X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "41",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189396,
+   "series_id": 17631,
+   "series": "Venom: P.O.V.",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189397,
+   "series_id": 14961,
+   "series": "Wade Wilson: Deadpool",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189398,
+   "series_id": 18255,
+   "series": "What The--?!",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189399,
+   "series_id": 7914,
+   "series": "X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "44",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 189400,
+   "series_id": 18256,
+   "series": "X-Men '92: Incursions",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-13"
+  },
+  {
+   "id": 145395,
+   "series_id": 4527,
+   "series": "Ice Cream Man",
+   "year": 2018,
+   "publisher": "Image",
+   "number": "46",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 173266,
+   "series_id": 9892,
+   "series": "The Seasons",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "13",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 174672,
+   "series_id": 3824,
+   "series": "Kaya",
+   "year": 2022,
+   "publisher": "Image",
+   "number": "38",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 184977,
+   "series_id": 11694,
+   "series": "Lost Fantasy",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "15",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 185215,
+   "series_id": 15845,
+   "series": "Absolute Catwoman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 185480,
+   "series_id": 12572,
+   "series": "Escape",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 185776,
+   "series_id": 16182,
+   "series": "Exquisite Corpses: Rascal Randy",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 187732,
+   "series_id": 16128,
+   "series": "Dark Knights of Steel II",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 187887,
+   "series_id": 15433,
+   "series": "Fireborn",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 187892,
+   "series_id": 4210,
+   "series": "Spawn",
+   "year": 1992,
+   "publisher": "Image",
+   "number": "382",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 187902,
+   "series_id": 16511,
+   "series": "Black Tower: The Raven Conspiracy",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 187903,
+   "series_id": 14789,
+   "series": "Bleeding Hearts",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 188957,
+   "series_id": 4248,
+   "series": "King Spawn",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "62",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189429,
+   "series_id": 17551,
+   "series": "Chainkata",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189431,
+   "series_id": 16601,
+   "series": "Crowbound",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189432,
+   "series_id": 17279,
+   "series": "Exquisite Corpses: Lone Gunman",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189434,
+   "series_id": 18263,
+   "series": "Gehenna: Lust for Conquest",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189435,
+   "series_id": 15477,
+   "series": "If Destruction Be Our Lot",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189436,
+   "series_id": 18264,
+   "series": "Innen",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189437,
+   "series_id": 16623,
+   "series": "Ofiusa",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189438,
+   "series_id": 2943,
+   "series": "Radiant Black",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "46",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189439,
+   "series_id": 16104,
+   "series": "The Eye Collector",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189440,
+   "series_id": 17846,
+   "series": "The Forgotten Five",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189441,
+   "series_id": 4252,
+   "series": "The Scorched",
+   "year": 2022,
+   "publisher": "Image",
+   "number": "59",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189443,
+   "series_id": 7874,
+   "series": "Witchblade",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "28",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189444,
+   "series_id": 18265,
+   "series": "Absolute Black Canary",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189445,
+   "series_id": 10354,
+   "series": "Absolute Flash",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "23",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189446,
+   "series_id": 3173,
+   "series": "Batman / Superman: World's Finest",
+   "year": 2022,
+   "publisher": "DC",
+   "number": "59",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189447,
+   "series_id": 15295,
+   "series": "Batwoman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189448,
+   "series_id": 6,
+   "series": "Catwoman",
+   "year": 2018,
+   "publisher": "DC",
+   "number": "95",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189449,
+   "series_id": 15296,
+   "series": "Deathstroke: The Terminator",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189450,
+   "series_id": 1510,
+   "series": "Detective Comics",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "1117",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189451,
+   "series_id": 14910,
+   "series": "End of Life",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189452,
+   "series_id": 17277,
+   "series": "Gangs of Gotham",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189453,
+   "series_id": 18266,
+   "series": "Green Lantern: Doomed Cosmos",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189454,
+   "series_id": 15297,
+   "series": "Lobo",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189455,
+   "series_id": 15298,
+   "series": "New Titans",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "43",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189456,
+   "series_id": 981,
+   "series": "Nightwing",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "146",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189457,
+   "series_id": 11731,
+   "series": "Superman Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "21",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189458,
+   "series_id": 5545,
+   "series": "Wonder Woman",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "41",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189459,
+   "series_id": 18267,
+   "series": "Avengers: Incursions",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189460,
+   "series_id": 17854,
+   "series": "Black Widow: Black, White & Red Room",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189461,
+   "series_id": 12316,
+   "series": "Fantastic Four",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "21",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189462,
+   "series_id": 17802,
+   "series": "Fugitive X-Force",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189463,
+   "series_id": 16281,
+   "series": "Gambit: Wanted",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189464,
+   "series_id": 14660,
+   "series": "Iron Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "15",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189465,
+   "series_id": 16886,
+   "series": "Midnight Fantastic Four",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189466,
+   "series_id": 16445,
+   "series": "Miles Morales: Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "6",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189467,
+   "series_id": 15229,
+   "series": "Punisher",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "13",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189468,
+   "series_id": 17611,
+   "series": "Spectacular Spider-Man",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "8",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189469,
+   "series_id": 16550,
+   "series": "Spider-Man / Hulk: Fire and Brimstone",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189470,
+   "series_id": 18268,
+   "series": "Spider-Punk",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189471,
+   "series_id": 18269,
+   "series": "Star Wars: Ahsoka – Escape from Thrawn",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189472,
+   "series_id": 10958,
+   "series": "The Amazing Spider-Man",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "1008",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189473,
+   "series_id": 12881,
+   "series": "Thor",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "805",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189474,
+   "series_id": 8106,
+   "series": "Uncanny X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "42",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 189475,
+   "series_id": 17833,
+   "series": "Your Friendly Neighborhood Spider-Man",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-20"
+  },
+  {
+   "id": 190310,
+   "series_id": 18385,
+   "series": "Star Wars: Skywalker Strikes",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-26"
+  },
+  {
+   "id": 185874,
+   "series_id": 7268,
+   "series": "Rook: Exodus",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "12",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 187716,
+   "series_id": 16346,
+   "series": "Chachu",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 187895,
+   "series_id": 1556,
+   "series": "The Department of Truth",
+   "year": 2020,
+   "publisher": "Image",
+   "number": "41",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188241,
+   "series_id": 15845,
+   "series": "Absolute Catwoman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188830,
+   "series_id": 9044,
+   "series": "Justice League Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "27",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188952,
+   "series_id": 16233,
+   "series": "Badrock",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "6",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188963,
+   "series_id": 4989,
+   "series": "w0rldtr33",
+   "year": 2023,
+   "publisher": "Image",
+   "number": "23",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188980,
+   "series_id": 16884,
+   "series": "Midnight X-Men",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 188992,
+   "series_id": 16016,
+   "series": "100 Bullets: The US of Anger",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189370,
+   "series_id": 17623,
+   "series": "Creature Corps",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189374,
+   "series_id": 18249,
+   "series": "Exquisite Corpses: Book of the Dead",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189994,
+   "series_id": 16670,
+   "series": "Crimes Against Nature",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189995,
+   "series_id": 7231,
+   "series": "Feral",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "30",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189996,
+   "series_id": 13283,
+   "series": "Final Boss",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "13",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189997,
+   "series_id": 4249,
+   "series": "Gunslinger",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "62",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189998,
+   "series_id": 8487,
+   "series": "Hyde Street",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "15",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 189999,
+   "series_id": 15889,
+   "series": "M1: Monster Racing League",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190000,
+   "series_id": 15446,
+   "series": "Red Roots",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190001,
+   "series_id": 5334,
+   "series": "Savage Dragon",
+   "year": 1993,
+   "publisher": "Image",
+   "number": "285",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190003,
+   "series_id": 16231,
+   "series": "That Texas Blood: Hell Comes to Allison Ranch",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190004,
+   "series_id": 9039,
+   "series": "The Rocketfellers",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "16",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190007,
+   "series_id": 17876,
+   "series": "Vampire on Aisle 6",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190009,
+   "series_id": 14687,
+   "series": "White Sky",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190010,
+   "series_id": 8482,
+   "series": "Absolute Wonder Woman",
+   "year": 2024,
+   "publisher": "DC",
+   "number": "28",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190011,
+   "series_id": 16511,
+   "series": "Black Tower: The Raven Conspiracy",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190012,
+   "series_id": 18323,
+   "series": "DC Power: Black Lightning 50th Anniversary Special",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190013,
+   "series_id": 4913,
+   "series": "Green Lantern",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "43",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190014,
+   "series_id": 2053,
+   "series": "Harley Quinn",
+   "year": 2021,
+   "publisher": "DC",
+   "number": "70",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190015,
+   "series_id": 18324,
+   "series": "Justice League: Arctic Attack Special",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190016,
+   "series_id": 18325,
+   "series": "Superboy-Prime Special",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190017,
+   "series_id": 15765,
+   "series": "Supergirl: Survive",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190018,
+   "series_id": 4158,
+   "series": "Superman",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "46",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190019,
+   "series_id": 5587,
+   "series": "The Flash",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "41",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190020,
+   "series_id": 15526,
+   "series": "Zatanna",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": "2027-01-04",
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190021,
+   "series_id": 16691,
+   "series": "Alien vs. X-Men",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190022,
+   "series_id": 17270,
+   "series": "Avengers",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190023,
+   "series_id": 17271,
+   "series": "Friendly Neighborhood Mary Jane",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190024,
+   "series_id": 17610,
+   "series": "Jean Grey",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190025,
+   "series_id": 17878,
+   "series": "Jessica Jones: Alias",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190026,
+   "series_id": 18326,
+   "series": "Marvel SFX: Thwip",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190027,
+   "series_id": 17512,
+   "series": "Predator vs. Punisher",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190028,
+   "series_id": 17276,
+   "series": "Spider-Woman",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190029,
+   "series_id": 16923,
+   "series": "Venom",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190030,
+   "series_id": 17855,
+   "series": "Wolverine: Origin III – The Dark Age",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 190031,
+   "series_id": 17556,
+   "series": "X-Orcists",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-01-27"
+  },
+  {
+   "id": 187645,
+   "series_id": 16622,
+   "series": "Exquisite Corpses: Fox Mask Killer",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 188714,
+   "series_id": 16595,
+   "series": "Hammerfist",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 188993,
+   "series_id": 10959,
+   "series": "Absolute Green Lantern",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "22",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190221,
+   "series_id": 17625,
+   "series": "Mirka Andolfo's Merciless",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190409,
+   "series_id": 7914,
+   "series": "X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "45",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190527,
+   "series_id": 8746,
+   "series": "Absolute Superman",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "28",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190528,
+   "series_id": 8747,
+   "series": "Batgirl",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "28",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190529,
+   "series_id": 12829,
+   "series": "Batman",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "18",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190530,
+   "series_id": 18452,
+   "series": "DC's Crazy Little Swamp Thing Called Love",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190531,
+   "series_id": 18179,
+   "series": "Hide Nor Hair",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "2",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190532,
+   "series_id": 16895,
+   "series": "Jonah Hex and the Shadow of Death",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190533,
+   "series_id": 3395,
+   "series": "Poison Ivy",
+   "year": 2022,
+   "publisher": "DC",
+   "number": "52",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190534,
+   "series_id": 16593,
+   "series": "Superman: The Stranger",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190535,
+   "series_id": 16896,
+   "series": "The Demon",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190537,
+   "series_id": 18454,
+   "series": "Impaler",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190538,
+   "series_id": 4248,
+   "series": "King Spawn",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "63",
+   "cutoff": "2027-01-04",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190539,
+   "series_id": 18455,
+   "series": "Li'l Dragon",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190541,
+   "series_id": 18456,
+   "series": "The Official Image Comics Timeline 2027 Revised Edition",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-04",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190542,
+   "series_id": 8082,
+   "series": "The Power Fantasy",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "19",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190544,
+   "series_id": 12309,
+   "series": "Captain America",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "20",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190545,
+   "series_id": 18458,
+   "series": "Hulk War: Infernal Rage",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190546,
+   "series_id": 18459,
+   "series": "Magneto: End of Days",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190547,
+   "series_id": 14960,
+   "series": "Marc Spector: Moon Knight",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "13",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190548,
+   "series_id": 16885,
+   "series": "Midnight Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190549,
+   "series_id": 10958,
+   "series": "The Amazing Spider-Man",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "1009",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190550,
+   "series_id": 14961,
+   "series": "Wade Wilson: Deadpool",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "13",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190551,
+   "series_id": 8331,
+   "series": "Wolverine",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "32",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190552,
+   "series_id": 15370,
+   "series": "X-Men United",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "11",
+   "cutoff": null,
+   "release": "2027-02-03"
+  },
+  {
+   "id": 190235,
+   "series_id": 18373,
+   "series": "Star Wars: Darth Vader - Shadows & Secrets",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-09"
+  },
+  {
+   "id": 190060,
+   "series_id": 229,
+   "series": "MAD Magazine",
+   "year": 2018,
+   "publisher": "DC",
+   "number": "604",
+   "cutoff": null,
+   "release": "2027-02-10"
+  },
+  {
+   "id": 190139,
+   "series_id": 8477,
+   "series": "Absolute Batman",
+   "year": 2024,
+   "publisher": "DC",
+   "number": "27",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 190481,
+   "series_id": 16591,
+   "series": "Legion of Super-Heroes",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 190506,
+   "series_id": 15422,
+   "series": "The Fury of Firestorm",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 190526,
+   "series_id": 18451,
+   "series": "Spider-Man Noir",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191238,
+   "series_id": 18595,
+   "series": "Radioactive Revolution",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191499,
+   "series_id": 64,
+   "series": "Action Comics",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "1107",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191500,
+   "series_id": 15616,
+   "series": "Barbara Gordon: Breakout",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "10",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191501,
+   "series_id": 15367,
+   "series": "Emperor Aquaman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "26",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191502,
+   "series_id": 9867,
+   "series": "Green Lantern Corps",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "25",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191503,
+   "series_id": 18669,
+   "series": "Joker / Harley: Malicious Intent",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191504,
+   "series_id": 18670,
+   "series": "Justice League vs. Godzilla vs. Kong III",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191505,
+   "series_id": 11642,
+   "series": "Supergirl",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "22",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191506,
+   "series_id": 16594,
+   "series": "Teen Titans",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191507,
+   "series_id": 16592,
+   "series": "The Doom Patrol",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "6",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191508,
+   "series_id": 11643,
+   "series": "Blood & Thunder",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "22",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191509,
+   "series_id": 9686,
+   "series": "Deadly Tales of the Gunslinger",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "23",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191510,
+   "series_id": 18671,
+   "series": "Electric Smoke",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "1",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191513,
+   "series_id": 13692,
+   "series": "The Darkness",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "11",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191514,
+   "series_id": 18181,
+   "series": "The Lost Bones of Lake Totem",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191515,
+   "series_id": 17837,
+   "series": "The Princess Murders",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191516,
+   "series_id": 18182,
+   "series": "The Territory",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": "2027-01-18",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191518,
+   "series_id": 18672,
+   "series": "Angela",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191519,
+   "series_id": 12746,
+   "series": "Black Cat",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "19",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191520,
+   "series_id": 15781,
+   "series": "Doomquest",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "8",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191521,
+   "series_id": 17610,
+   "series": "Jean Grey",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191522,
+   "series_id": 16886,
+   "series": "Midnight Fantastic Four",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191523,
+   "series_id": 15229,
+   "series": "Punisher",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "14",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191524,
+   "series_id": 18673,
+   "series": "Rock 'n' Roller Coaster Starring the Muppets: Play the Music!",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191525,
+   "series_id": 17276,
+   "series": "Spider-Woman",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191526,
+   "series_id": 8106,
+   "series": "Uncanny X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "43",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191527,
+   "series_id": 16923,
+   "series": "Venom",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 191528,
+   "series_id": 17556,
+   "series": "X-Orcists",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": "2027-01-11",
+   "release": "2027-02-10"
+  },
+  {
+   "id": 150493,
+   "series_id": 4527,
+   "series": "Ice Cream Man",
+   "year": 2018,
+   "publisher": "Image",
+   "number": "47",
+   "cutoff": "2027-01-25",
+   "release": "2027-02-17"
+  },
+  {
+   "id": 188981,
+   "series_id": 16884,
+   "series": "Midnight X-Men",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-02-17"
+  },
+  {
+   "id": 190419,
+   "series_id": 15701,
+   "series": "Absolute Green Arrow",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "7",
+   "cutoff": "2027-01-25",
+   "release": "2027-02-17"
+  },
+  {
+   "id": 190410,
+   "series_id": 7914,
+   "series": "X-Men",
+   "year": 2024,
+   "publisher": "Marvel",
+   "number": "46",
+   "cutoff": "2027-01-25",
+   "release": "2027-02-24"
+  },
+  {
+   "id": 191581,
+   "series_id": 14687,
+   "series": "White Sky",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "10",
+   "cutoff": "2027-02-01",
+   "release": "2027-02-24"
+  },
+  {
+   "id": 187646,
+   "series_id": 16622,
+   "series": "Exquisite Corpses: Fox Mask Killer",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": "2027-02-08",
+   "release": "2027-03-03"
+  },
+  {
+   "id": 191204,
+   "series_id": 7265,
+   "series": "Geiger",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "26",
+   "cutoff": "2027-02-15",
+   "release": "2027-03-10"
+  },
+  {
+   "id": 191850,
+   "series_id": 18726,
+   "series": "Meals to Astonish: X-Men",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-03-10"
+  },
+  {
+   "id": 190234,
+   "series_id": 18372,
+   "series": "Miles Morales: The Ultimate Spider-Man",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-03-16"
+  },
+  {
+   "id": 191205,
+   "series_id": 7269,
+   "series": "Redcoat",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "23",
+   "cutoff": "2027-02-22",
+   "release": "2027-03-17"
+  },
+  {
+   "id": 190233,
+   "series_id": 18371,
+   "series": "Spider-Gwen: The Radioactive Spider-Woman",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-03-23"
+  },
+  {
+   "id": 191582,
+   "series_id": 14687,
+   "series": "White Sky",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "11",
+   "cutoff": "2027-03-01",
+   "release": "2027-03-24"
+  },
+  {
+   "id": 190560,
+   "series_id": 18461,
+   "series": "Absolute Justice",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-04-07"
+  },
+  {
+   "id": 188829,
+   "series_id": 18110,
+   "series": "Justice League Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-06-22"
+  },
+  {
+   "id": 130955,
+   "series_id": 8078,
+   "series": "C.O.W.L. 1964",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-06-30"
+  },
+  {
+   "id": 130957,
+   "series_id": 8274,
+   "series": "Dead Eyes: The Empty Frames",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-06-30"
+  },
+  {
+   "id": 158517,
+   "series_id": 12342,
+   "series": "I, Tyrant",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-06-30"
+  },
+  {
+   "id": 184347,
+   "series_id": 9023,
+   "series": "Spider-Man Loves Mary Jane",
+   "year": 2019,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2030-09-30"
+  }
+ ]
+}
