@@ -1,7 +1,7 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
  "fetched": "2026-12-29",
- "synced": "2026-12-29T19:49:02.118Z",
+ "synced": "2026-12-29T19:51:55.474Z",
  "full": "2026-12-29T19:49:02.118Z",
  "issues": [
   {
@@ -2643,16 +2643,6 @@
    "number": "7",
    "cutoff": null,
    "release": "2027-06-30"
-  },
-  {
-   "id": 184347,
-   "series_id": 9023,
-   "series": "Spider-Man Loves Mary Jane",
-   "year": 2019,
-   "publisher": "Marvel",
-   "number": "3",
-   "cutoff": null,
-   "release": "2030-09-30"
   }
  ]
 }
