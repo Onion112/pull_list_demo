@@ -1,7 +1,8 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
  "fetched": "2026-12-29",
- "synced": "2026-12-29T19:51:55.474Z",
+ "synced": "2026-12-29T19:53:15.353Z",
+ "full": "2026-12-29T19:53:15.353Z",
  "issues": [
   {
    "id": 188953,
@@ -10,7 +11,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -20,7 +21,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -30,7 +31,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -40,7 +41,7 @@
    "year": 2021,
    "publisher": "Image",
    "number": "61",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -50,7 +51,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -60,7 +61,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -70,7 +71,7 @@
    "year": 1993,
    "publisher": "Image",
    "number": "284",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -80,7 +81,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -90,7 +91,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -100,7 +101,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -110,7 +111,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -120,7 +121,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -130,7 +131,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -140,7 +141,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -150,7 +151,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2026-12-30"
   },
   {
@@ -190,7 +191,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -200,7 +201,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -210,7 +211,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -220,7 +221,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "21",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -230,7 +231,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "9",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -240,7 +241,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "10",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -250,7 +251,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "10",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -260,7 +261,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "8",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -270,7 +271,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "27",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -280,7 +281,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "27",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -290,7 +291,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "17",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -300,7 +301,7 @@
    "year": 2027,
    "publisher": "DC",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -310,7 +311,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -320,7 +321,7 @@
    "year": 2022,
    "publisher": "DC",
    "number": "51",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -330,7 +331,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -340,7 +341,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -350,7 +351,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -360,7 +361,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -370,7 +371,7 @@
    "year": 2027,
    "publisher": "Image",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -380,7 +381,7 @@
    "year": 2024,
    "publisher": "Image",
    "number": "18",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -390,7 +391,7 @@
    "year": 2027,
    "publisher": "Image",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -400,7 +401,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -410,7 +411,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "19",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -420,7 +421,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -430,7 +431,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -440,7 +441,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "14",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -450,7 +451,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -460,7 +461,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "1007",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -470,7 +471,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -480,7 +481,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "31",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-06"
   },
   {
@@ -490,7 +491,7 @@
    "year": 2027,
    "publisher": "Image",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -500,7 +501,7 @@
    "year": 2024,
    "publisher": "DC",
    "number": "26",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -510,7 +511,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -520,7 +521,7 @@
    "year": 2016,
    "publisher": "DC",
    "number": "1106",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -530,7 +531,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "9",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -540,7 +541,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "6",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -550,7 +551,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -560,7 +561,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "25",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -570,7 +571,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "24",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -580,7 +581,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -590,7 +591,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "21",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -600,7 +601,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -610,7 +611,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -620,7 +621,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "10",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -630,7 +631,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "21",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -640,7 +641,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -650,7 +651,7 @@
    "year": 2024,
    "publisher": "Image",
    "number": "22",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -660,7 +661,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "6",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -670,7 +671,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -680,7 +681,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -690,7 +691,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "18",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -700,7 +701,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -710,7 +711,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -720,7 +721,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -730,7 +731,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -740,7 +741,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -750,7 +751,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -760,7 +761,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -770,7 +771,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "41",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -780,7 +781,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -790,7 +791,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -800,7 +801,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -810,7 +811,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "44",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -820,7 +821,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-13"
   },
   {
@@ -830,7 +831,7 @@
    "year": 2018,
    "publisher": "Image",
    "number": "46",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -840,7 +841,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "13",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -850,7 +851,7 @@
    "year": 2022,
    "publisher": "Image",
    "number": "38",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -860,7 +861,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "15",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -870,7 +871,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -880,7 +881,7 @@
    "year": 2025,
    "publisher": "Image",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -890,7 +891,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -900,7 +901,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "6",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -910,7 +911,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -920,7 +921,7 @@
    "year": 1992,
    "publisher": "Image",
    "number": "382",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -930,7 +931,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -940,7 +941,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "10",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -950,7 +951,7 @@
    "year": 2021,
    "publisher": "Image",
    "number": "62",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -960,7 +961,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -970,7 +971,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -980,7 +981,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -990,7 +991,7 @@
    "year": 2027,
    "publisher": "Image",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1000,7 +1001,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "8",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1010,7 +1011,7 @@
    "year": 2027,
    "publisher": "Image",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1020,7 +1021,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1030,7 +1031,7 @@
    "year": 2021,
    "publisher": "Image",
    "number": "46",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1040,7 +1041,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "8",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1050,7 +1051,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1060,7 +1061,7 @@
    "year": 2022,
    "publisher": "Image",
    "number": "59",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1070,7 +1071,7 @@
    "year": 2024,
    "publisher": "Image",
    "number": "28",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1080,7 +1081,7 @@
    "year": 2027,
    "publisher": "DC",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1090,7 +1091,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "23",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1100,7 +1101,7 @@
    "year": 2022,
    "publisher": "DC",
    "number": "59",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1110,7 +1111,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1120,7 +1121,7 @@
    "year": 2018,
    "publisher": "DC",
    "number": "95",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1130,7 +1131,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1140,7 +1141,7 @@
    "year": 2016,
    "publisher": "DC",
    "number": "1117",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1150,7 +1151,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "12",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1160,7 +1161,7 @@
    "year": 2027,
    "publisher": "DC",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1170,7 +1171,7 @@
    "year": 2027,
    "publisher": "DC",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1180,7 +1181,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1190,7 +1191,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "43",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1200,7 +1201,7 @@
    "year": 2016,
    "publisher": "DC",
    "number": "146",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1210,7 +1211,7 @@
    "year": 2025,
    "publisher": "DC",
    "number": "21",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1220,7 +1221,7 @@
    "year": 2023,
    "publisher": "DC",
    "number": "41",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1230,7 +1231,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1240,7 +1241,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1250,7 +1251,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "21",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1260,7 +1261,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1270,7 +1271,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1280,7 +1281,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "15",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1290,7 +1291,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1300,7 +1301,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "6",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1310,7 +1311,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "13",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1320,7 +1321,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "8",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1330,7 +1331,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1340,7 +1341,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1350,7 +1351,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1360,7 +1361,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "1008",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1370,7 +1371,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "805",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1380,7 +1381,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "42",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1390,7 +1391,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-20"
   },
   {
@@ -1480,7 +1481,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1490,7 +1491,7 @@
    "year": 2026,
    "publisher": "DC",
    "number": "7",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1750,7 +1751,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1760,7 +1761,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1770,7 +1771,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1780,7 +1781,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1790,7 +1791,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1800,7 +1801,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1810,7 +1811,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1820,7 +1821,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1830,7 +1831,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "4",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1840,7 +1841,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "2",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1850,7 +1851,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "3",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-01-27"
   },
   {
@@ -1870,7 +1871,7 @@
    "year": 2026,
    "publisher": "Image",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -1900,7 +1901,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "45",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2050,7 +2051,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "20",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2060,7 +2061,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2070,7 +2071,7 @@
    "year": 2027,
    "publisher": "Marvel",
    "number": "1",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2080,7 +2081,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "13",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2090,7 +2091,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "5",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2100,7 +2101,7 @@
    "year": 2025,
    "publisher": "Marvel",
    "number": "1009",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2110,7 +2111,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "13",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2120,7 +2121,7 @@
    "year": 2024,
    "publisher": "Marvel",
    "number": "32",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2130,7 +2131,7 @@
    "year": 2026,
    "publisher": "Marvel",
    "number": "11",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-03"
   },
   {
@@ -2150,7 +2151,7 @@
    "year": 2018,
    "publisher": "DC",
    "number": "604",
-   "cutoff": null,
+   "cutoff": "2026-12-21",
    "release": "2027-02-10"
   },
   {
