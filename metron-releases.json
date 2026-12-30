@@ -1,42 +1,9 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
- "fetched": "2026-12-29",
- "synced": "2026-12-29T20:16:08.995Z",
+ "fetched": "2026-12-30",
+ "synced": "2026-12-30T11:59:18.885Z",
  "full": "2026-12-29T20:16:08.995Z",
  "issues": [
-  {
-   "id": 190312,
-   "series_id": 18387,
-   "series": "Captain America",
-   "year": 2026,
-   "publisher": "Marvel",
-   "number": "2",
-   "cutoff": null,
-   "release": "2026-12-15",
-   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-ff0b3207-3a0a-4d3a-bdd7-1a1d792d2c04-0.jpg"
-  },
-  {
-   "id": 190316,
-   "series_id": 18391,
-   "series": "Sorcerer Supreme: Rise of the Scarlet Witch",
-   "year": 2026,
-   "publisher": "Marvel",
-   "number": "1",
-   "cutoff": null,
-   "release": "2026-12-15",
-   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-b9f9a2d2-f2e3-44d2-abf1-da51414e8768-0.jpg"
-  },
-  {
-   "id": 190317,
-   "series_id": 18392,
-   "series": "Moonstar: Edge of Doubt",
-   "year": 2026,
-   "publisher": "Marvel",
-   "number": "1",
-   "cutoff": null,
-   "release": "2026-12-15",
-   "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-e6443709-2c04-4832-b35d-2db5d57e6636-0.jpg"
-  },
   {
    "id": 185496,
    "series_id": 17553,
@@ -500,6 +467,17 @@
    "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-5712e174-8e54-4a56-a514-0eb034fb2ba5-0.jpg"
   },
   {
+   "id": 191894,
+   "series_id": 18754,
+   "series": "Marvel Multiverse: Incursions Infinity Comic",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2026-12-22",
+   "image": "https://static.metron.cloud/media/issue/2026/12/29/5f1cddece0584271a9392428082b1c50.jpg"
+  },
+  {
    "id": 166545,
    "series_id": 8487,
    "series": "Hyde Street",
@@ -828,6 +806,17 @@
    "cutoff": null,
    "release": "2026-12-23",
    "image": "https://static.metron.cloud/media/issue/2026/12/21/4f1030b6bc24493687db1cdf5454a4d0.jpg"
+  },
+  {
+   "id": 191895,
+   "series_id": 18754,
+   "series": "Marvel Multiverse: Incursions Infinity Comic",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2026-12-29",
+   "image": "https://static.metron.cloud/media/issue/2026/12/29/ab3813e8e6444749a809cadd06f567d4.jpg"
   },
   {
    "id": 188953,
