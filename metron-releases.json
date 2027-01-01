@@ -1,7 +1,7 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
- "fetched": "2026-12-31",
- "synced": "2026-12-31T12:28:55.353Z",
+ "fetched": "2027-01-01",
+ "synced": "2027-01-01T12:56:36.088Z",
  "full": "2026-12-29T20:16:08.995Z",
  "issues": [
   {
@@ -599,17 +599,6 @@
    "image": "https://static.metron.cloud/media/issue/2026/10/03/1f710b2a36a84f32ad731e1fa44be5e7.jpg"
   },
   {
-   "id": 185781,
-   "series_id": 16595,
-   "series": "Hammerfist",
-   "year": 2026,
-   "publisher": "Image",
-   "number": "4",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/08/large-8030423.jpg"
-  },
-  {
    "id": 185859,
    "series_id": 10959,
    "series": "Absolute Green Lantern",
@@ -621,17 +610,6 @@
    "image": "https://static.metron.cloud/media/issue/2026/11/08/large-2823998.jpg"
   },
   {
-   "id": 185877,
-   "series_id": 11736,
-   "series": "The Curse of Sherlee Johnson",
-   "year": 2025,
-   "publisher": "Image",
-   "number": "9",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/10/05/0df435616a664b16a1016beaa49c128f.jpg"
-  },
-  {
    "id": 185889,
    "series_id": 15370,
    "series": "X-Men United",
@@ -640,7 +618,7 @@
    "number": "10",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/10/05/53505119bcb74f1bab864ce9240b0051.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/a1e7fad211cd44d3bfd9162587276868.jpg"
   },
   {
    "id": 187894,
@@ -816,7 +794,7 @@
    "number": "5",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/278f8b02d68149baa5623089b7b88881.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/e5dae2a81be04d80a83c324ae438b783.jpg"
   },
   {
    "id": 189253,
@@ -827,7 +805,7 @@
    "number": "19",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/45b4541a7eb645d59488438fbe7c4687.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/86c1d678ce19493dbc75100cb5df0010.jpg"
   },
   {
    "id": 189254,
@@ -838,18 +816,7 @@
    "number": "1",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/aec9cf6525c34245acddfb8d71646e8d.jpg"
-  },
-  {
-   "id": 189255,
-   "series_id": 15781,
-   "series": "Doomquest",
-   "year": 2026,
-   "publisher": "Marvel",
-   "number": "7",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/42c91e9d66964e34b20a0d9b9fd072f0.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/591b90196af0429a9f1c54c5eed3d3bc.jpg"
   },
   {
    "id": 189256,
@@ -860,7 +827,7 @@
    "number": "14",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/84f5041e60694e24a74be881c7fc6334.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/4e759d97de674414a07acc6080b65fb7.jpg"
   },
   {
    "id": 189257,
@@ -871,7 +838,7 @@
    "number": "5",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/c656a735a5d940ee94cbdc98649235b8.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/9dbee4c34b44458ba050fb93cc7687a0.jpg"
   },
   {
    "id": 189258,
@@ -882,7 +849,7 @@
    "number": "1007",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/6f0c866b05f04767b0bc4922e2857124.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1818956b22ec44b59ef1be41954dc806.jpg"
   },
   {
    "id": 189259,
@@ -893,7 +860,7 @@
    "number": "5",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/56ba46e996204c78b122e92aea9f8722.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/c55daf80e7bd4eaeaadae597acef52e8.jpg"
   },
   {
    "id": 189260,
@@ -904,7 +871,7 @@
    "number": "31",
    "cutoff": "2026-12-21",
    "release": "2027-01-06",
-   "image": "https://static.metron.cloud/media/issue/2026/11/16/1bcc346770b241bab28684f64657a65e.jpg"
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/a93502bf18a540259d39d497b52fe875.jpg"
   },
   {
    "id": 187685,
@@ -1292,17 +1259,6 @@
    "image": "https://static.metron.cloud/media/issue/2025/05/08/77c92581730044b6979d290e98cfaaed.jpg"
   },
   {
-   "id": 173266,
-   "series_id": 9892,
-   "series": "The Seasons",
-   "year": 2025,
-   "publisher": "Image",
-   "number": "13",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-20",
-   "image": "https://static.metron.cloud/media/issue/2026/07/30/33e6597bdca84cf2b3e3108858df02cb.jpg"
-  },
-  {
    "id": 174672,
    "series_id": 3824,
    "series": "Kaya",
@@ -1334,17 +1290,6 @@
    "cutoff": "2026-12-21",
    "release": "2027-01-20",
    "image": "https://static.metron.cloud/media/issue/2026/09/26/bc04a06c6e5e47e183fe6eabeacddb62.jpg"
-  },
-  {
-   "id": 185480,
-   "series_id": 12572,
-   "series": "Escape",
-   "year": 2025,
-   "publisher": "Image",
-   "number": "11",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-20",
-   "image": "https://static.metron.cloud/media/issue/2026/09/28/0582ab89aff14cba9bc274989585dd08.jpg"
   },
   {
    "id": 185776,
@@ -1422,6 +1367,17 @@
    "cutoff": "2026-12-21",
    "release": "2027-01-20",
    "image": "https://static.metron.cloud/media/issue/2026/11/12/king-spawn-62.jpg"
+  },
+  {
+   "id": 189255,
+   "series_id": 15781,
+   "series": "Doomquest",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "7",
+   "cutoff": "2026-12-21",
+   "release": "2027-01-20",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/doomquest-7.jpg"
   },
   {
    "id": 189429,
@@ -1664,17 +1620,6 @@
    "cutoff": "2026-12-21",
    "release": "2027-01-20",
    "image": "https://static.metron.cloud/media/issue/2026/11/20/78c92a7f653e484793feb268c651222e.jpg"
-  },
-  {
-   "id": 189454,
-   "series_id": 15297,
-   "series": "Lobo",
-   "year": 2026,
-   "publisher": "DC",
-   "number": "11",
-   "cutoff": "2026-12-21",
-   "release": "2027-01-20",
-   "image": "https://static.metron.cloud/media/issue/2026/11/20/4a3a365fc18040cf8cea4fd3452a8325.jpg"
   },
   {
    "id": 189455,
@@ -2579,17 +2524,6 @@
    "image": "https://static.metron.cloud/media/issue/2026/12/10/d5a9c1d2d88e40ddb62527e8c44ffe1e.jpg"
   },
   {
-   "id": 190538,
-   "series_id": 4248,
-   "series": "King Spawn",
-   "year": 2021,
-   "publisher": "Image",
-   "number": "63",
-   "cutoff": "2027-01-04",
-   "release": "2027-02-03",
-   "image": "https://static.metron.cloud/media/issue/2026/12/10/king-spawn-63.jpg"
-  },
-  {
    "id": 190539,
    "series_id": 18455,
    "series": "Li'l Dragon",
@@ -3107,6 +3041,50 @@
    "image": "https://static.metron.cloud/media/issue/2025/07/21/77ad35033ad641eb898205fa2ee59088.jpg"
   },
   {
+   "id": 173266,
+   "series_id": 9892,
+   "series": "The Seasons",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "13",
+   "cutoff": "2026-12-21",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/07/30/33e6597bdca84cf2b3e3108858df02cb.jpg"
+  },
+  {
+   "id": 185480,
+   "series_id": 12572,
+   "series": "Escape",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "11",
+   "cutoff": "2026-12-21",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/09/28/0582ab89aff14cba9bc274989585dd08.jpg"
+  },
+  {
+   "id": 185781,
+   "series_id": 16595,
+   "series": "Hammerfist",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": "2026-12-21",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/11/08/large-8030423.jpg"
+  },
+  {
+   "id": 185877,
+   "series_id": 11736,
+   "series": "The Curse of Sherlee Johnson",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": "2026-12-21",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/10/05/0df435616a664b16a1016beaa49c128f.jpg"
+  },
+  {
    "id": 188981,
    "series_id": 16884,
    "series": "Midnight X-Men",
@@ -3118,6 +3096,17 @@
    "image": "https://static.metron.cloud/media/issue/2026/11/12/734b736f905c48fa82ef3443ef94c31b.jpg"
   },
   {
+   "id": 189454,
+   "series_id": 15297,
+   "series": "Lobo",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "11",
+   "cutoff": "2026-12-21",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/11/20/4a3a365fc18040cf8cea4fd3452a8325.jpg"
+  },
+  {
    "id": 190419,
    "series_id": 15701,
    "series": "Absolute Green Arrow",
@@ -3127,6 +3116,468 @@
    "cutoff": "2027-01-25",
    "release": "2027-02-17",
    "image": "https://static.metron.cloud/media/issue/2026/12/05/6a5eb6f3b79f4ab98d573f72b028ecc9.jpg"
+  },
+  {
+   "id": 190538,
+   "series_id": 4248,
+   "series": "King Spawn",
+   "year": 2021,
+   "publisher": "Image",
+   "number": "63",
+   "cutoff": "2027-01-04",
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/10/king-spawn-63.jpg"
+  },
+  {
+   "id": 192072,
+   "series_id": 16894,
+   "series": "Avengelyne",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/3221a43c02604d4c99b000070649aff4.jpg"
+  },
+  {
+   "id": 192073,
+   "series_id": 16463,
+   "series": "Bug Wars: The Coming of The Wardoom",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/f21d2c985b99435694c97b3bdd0eea1b.jpg"
+  },
+  {
+   "id": 192074,
+   "series_id": 17551,
+   "series": "Chainkata",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/c5c7bf042c014f6b85e2061a2755cbb9.jpg"
+  },
+  {
+   "id": 192075,
+   "series_id": 14495,
+   "series": "D'Orc",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "13",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/7e0c7e4cb5e74e22a0731a6b02742290.jpg"
+  },
+  {
+   "id": 192076,
+   "series_id": 17279,
+   "series": "Exquisite Corpses: Lone Gunman",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/fc2efc449d5b4760b60a154a3e6e1854.jpg"
+  },
+  {
+   "id": 192077,
+   "series_id": 15433,
+   "series": "Fireborn",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "8",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/0fc327d5b1bf40bea1673bf4e0c36b2a.jpg"
+  },
+  {
+   "id": 192079,
+   "series_id": 18263,
+   "series": "Gehenna: Lust for Conquest",
+   "year": 2027,
+   "publisher": "Image",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/b37ae33ae9cb4d359ffa4f3edd3cbd7d.jpg"
+  },
+  {
+   "id": 192080,
+   "series_id": 9473,
+   "series": "Hornsby & Halo",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "19",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/920685e44b964304b1a2bf26f8a0f274.jpg"
+  },
+  {
+   "id": 192081,
+   "series_id": 15477,
+   "series": "If Destruction Be Our Lot",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/2d1a6763bc644a069eb3d5d93e7d0bd2.jpg"
+  },
+  {
+   "id": 192082,
+   "series_id": 11694,
+   "series": "Lost Fantasy",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "16",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/13a273abd80b4640a43b97b9eef7387f.jpg"
+  },
+  {
+   "id": 192083,
+   "series_id": 16623,
+   "series": "Ofiusa",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "6",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/f8d2292d76224c74bc86a592c39c4893.jpg"
+  },
+  {
+   "id": 192084,
+   "series_id": 4210,
+   "series": "Spawn",
+   "year": 1992,
+   "publisher": "Image",
+   "number": "383",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/7c8ab0e45e9b4f13bd4d97a03567bbdd.jpg"
+  },
+  {
+   "id": 192085,
+   "series_id": 11736,
+   "series": "The Curse of Sherlee Johnson",
+   "year": 2025,
+   "publisher": "Image",
+   "number": "10",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/2123558b6efa42ffb873f881c14ac797.jpg"
+  },
+  {
+   "id": 192086,
+   "series_id": 16104,
+   "series": "The Eye Collector",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/fa17e22748bc4ffdaa9894d3e669c9ea.jpg"
+  },
+  {
+   "id": 192087,
+   "series_id": 17846,
+   "series": "The Forgotten Five",
+   "year": 2026,
+   "publisher": "Image",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1850188a45c84475824541897075b050.jpg"
+  },
+  {
+   "id": 192089,
+   "series_id": 7874,
+   "series": "Witchblade",
+   "year": 2024,
+   "publisher": "Image",
+   "number": "29",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/955997f5f4db4647aef2fd4e3b70338e.jpg"
+  },
+  {
+   "id": 192090,
+   "series_id": 10354,
+   "series": "Absolute Flash",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "24",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1ff8edec3e794cef8881a824aff89e29.jpg"
+  },
+  {
+   "id": 192091,
+   "series_id": 3173,
+   "series": "Batman / Superman: World's Finest",
+   "year": 2022,
+   "publisher": "DC",
+   "number": "60",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/515ca860bf35475bbd670383e30bfa6d.jpg"
+  },
+  {
+   "id": 192092,
+   "series_id": 18810,
+   "series": "Batman: Reign of Assassins",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/bea329862e9b499295b12d0fc30528ac.jpg"
+  },
+  {
+   "id": 192093,
+   "series_id": 15295,
+   "series": "Batwoman",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/eb7db553f62c4f86ad4cdbff783097ca.jpg"
+  },
+  {
+   "id": 192094,
+   "series_id": 6,
+   "series": "Catwoman",
+   "year": 2018,
+   "publisher": "DC",
+   "number": "96",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": null
+  },
+  {
+   "id": 192095,
+   "series_id": 15296,
+   "series": "Deathstroke: The Terminator",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/8a1692e93ad34a3693033fd0acc751eb.jpg"
+  },
+  {
+   "id": 192096,
+   "series_id": 1510,
+   "series": "Detective Comics",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "1118",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": null
+  },
+  {
+   "id": 192097,
+   "series_id": 17277,
+   "series": "Gangs of Gotham",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/b8ae9b055a0b4dbd916c3dda6a0504f0.jpg"
+  },
+  {
+   "id": 192098,
+   "series_id": 18266,
+   "series": "Green Lantern: Doomed Cosmos",
+   "year": 2027,
+   "publisher": "DC",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/9e3119b20b3f4e2b85d03c7aa5728ddc.jpg"
+  },
+  {
+   "id": 192099,
+   "series_id": 15298,
+   "series": "New Titans",
+   "year": 2026,
+   "publisher": "DC",
+   "number": "44",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/68f46272bc5547319534b2acff8683da.jpg"
+  },
+  {
+   "id": 192100,
+   "series_id": 981,
+   "series": "Nightwing",
+   "year": 2016,
+   "publisher": "DC",
+   "number": "147",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/ca5c474abc8a48d0a8a2d8e5b82268cb.jpg"
+  },
+  {
+   "id": 192101,
+   "series_id": 11731,
+   "series": "Superman Unlimited",
+   "year": 2025,
+   "publisher": "DC",
+   "number": "22",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1a64dd5e0cee4d3c9cbe390198c533ee.jpg"
+  },
+  {
+   "id": 192102,
+   "series_id": 5545,
+   "series": "Wonder Woman",
+   "year": 2023,
+   "publisher": "DC",
+   "number": "42",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/189b4511097640809f798ff947654010.jpg"
+  },
+  {
+   "id": 192103,
+   "series_id": 17270,
+   "series": "Avengers",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/195c3b16e9ba478ea7d20169d39b909b.jpg"
+  },
+  {
+   "id": 192104,
+   "series_id": 15328,
+   "series": "Daredevil",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "12",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/93ce6c91541546dda6af8f177bad3aa8.jpg"
+  },
+  {
+   "id": 192105,
+   "series_id": 12316,
+   "series": "Fantastic Four",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "22",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/c17d9f3eab4744af8bd4c02fab66e2ef.jpg"
+  },
+  {
+   "id": 192106,
+   "series_id": 14660,
+   "series": "Iron Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "16",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/a203b8e77e3d4cf19ed0fa12d45b278a.jpg"
+  },
+  {
+   "id": 192107,
+   "series_id": 17629,
+   "series": "Maximum X-Men",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "3",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/d4cefad2366c4b9493c95fafebe4961c.jpg"
+  },
+  {
+   "id": 192108,
+   "series_id": 16445,
+   "series": "Miles Morales: Spider-Man",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "7",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/cb218a1aadf24f0880562e22e409e084.jpg"
+  },
+  {
+   "id": 192109,
+   "series_id": 16053,
+   "series": "Spider-Man: Long Way Home",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "5",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/8bb8a990312c47329eaa83f4b06797a9.jpg"
+  },
+  {
+   "id": 192110,
+   "series_id": 18253,
+   "series": "Star Wars / Marvel: Hope Assembles",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "2",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/8d99df825646465189cabe2f6a12b03a.jpg"
+  },
+  {
+   "id": 192111,
+   "series_id": 10958,
+   "series": "The Amazing Spider-Man",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "1010",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1ca9d83f5f6842639edf3601465b369e.jpg"
+  },
+  {
+   "id": 192112,
+   "series_id": 12881,
+   "series": "Thor",
+   "year": 2025,
+   "publisher": "Marvel",
+   "number": "806",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/1f2859812e6442f4b4c8cd6aee73924c.jpg"
+  },
+  {
+   "id": 192113,
+   "series_id": 16924,
+   "series": "Wolverine: Paradise",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "4",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/11313befce334124887e43787e7affcc.jpg"
+  },
+  {
+   "id": 192114,
+   "series_id": 18811,
+   "series": "X-Men: Regulators",
+   "year": 2027,
+   "publisher": "Marvel",
+   "number": "1",
+   "cutoff": null,
+   "release": "2027-02-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/cf5e2e7d456548d8a22607ed0a5104fc.jpg"
   },
   {
    "id": 190410,
@@ -3204,6 +3655,17 @@
    "cutoff": "2027-02-22",
    "release": "2027-03-17",
    "image": "https://static.metron.cloud/media/issue/2026/12/20/large-9752176.jpg"
+  },
+  {
+   "id": 192213,
+   "series_id": 15781,
+   "series": "Doomquest",
+   "year": 2026,
+   "publisher": "Marvel",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-03-17",
+   "image": "https://static.metron.cloud/media/issue/2026/12/31/c9cc407b49cb40119588d127cd4e97e8.jpg"
   },
   {
    "id": 190233,
