@@ -1,7 +1,7 @@
 {
  "source": "Metron (metron.cloud), CC BY-SA 4.0",
- "fetched": "2027-01-01",
- "synced": "2027-01-01T12:56:36.088Z",
+ "fetched": "2027-01-02",
+ "synced": "2027-01-02T11:36:24.930Z",
  "full": "2026-12-29T20:16:08.995Z",
  "issues": [
   {
@@ -3754,6 +3754,17 @@
    "cutoff": null,
    "release": "2027-06-30",
    "image": "https://static.metron.cloud/media/issue/2025/12/09/c4bf030ce07a41c0b8f759a8b17d16f5.jpg"
+  },
+  {
+   "id": 192291,
+   "series_id": 8380,
+   "series": "Sunstone",
+   "year": 2014,
+   "publisher": "Image",
+   "number": "9",
+   "cutoff": null,
+   "release": "2027-07-13",
+   "image": "https://static.metron.cloud/media/issue/2027/01/01/sunstone_v9_Page_001.jpg"
   }
  ]
 }
